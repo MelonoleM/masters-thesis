@@ -9,7 +9,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import unquote
 
-from tools import demo, home
+from tools import demo, home, papers
 
 ROOT = Path(__file__).resolve().parent
 KINDS = {
@@ -58,7 +58,8 @@ def new(root, kind, title, key=None):
 
 
 def pages(root):
-    docs = ["STATUS.md", "topics/intake.md", "topics/compare.md",
+    docs = ["STATUS.md", "HANDOFF.md", "DECISIONS.md", "ROADMAP.md", "SYNC.md",
+            "topics/intake.md", "topics/compare.md", "literature/access.md",
             "literature/README.md", "studies/README.md", "data/README.md",
             "writing/claims.md", "writing/outline.md", "journal/README.md",
             "src/README.md", "README.md", "DESIGN.md", "AGENTS.md"]
@@ -178,6 +179,9 @@ def extract(root, path):
 def main():
     parser = argparse.ArgumentParser(description="硕士课题工作区")
     sub = parser.add_subparsers(dest="action", required=True)
+    lookup = sub.add_parser("find", help="将公开关键词发送至 Crossref，获取候选题录")
+    lookup.add_argument("query")
+    lookup.add_argument("--limit", type=int, default=8, choices=range(1, 21))
     for name, help_text in [("build", "生成本地首页并补齐目录"), ("check", "检查链接、题录键和已跟踪文件"),
                             ("demo", "单独运行合成示例"), ("hash", "计算 SHA-256"), ("extract", "按页提取 PDF")]:
         cmd = sub.add_parser(name, help=help_text)
@@ -188,6 +192,9 @@ def main():
     cmd.add_argument("title")
     cmd.add_argument("--key", help="阅读卡对应的题录键")
     args = parser.parse_args()
+    if args.action == "find":
+        print("本地候选清单", papers.find(ROOT, args.query, args.limit))
+        return 0
     if args.action == "check":
         return check(ROOT)
     if args.action == "hash":

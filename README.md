@@ -2,6 +2,12 @@
 
 硕士课题共享工作区。当前计划见 [STATUS.md](STATUS.md)，环境取舍见[设计方案](DESIGN.md)。
 
+## 跨设备工作
+
+新电脑克隆后运行 `python work.py setup`。日常开始用 `python work.py start`，收工前更新[交接](HANDOFF.md)并运行 `python work.py finish`。检查通过后复核文件并提交推送。详见[两地同步](SYNC.md)、[决策记录](DECISIONS.md)和[里程碑](ROADMAP.md)。
+
+查论文从[检索与全文获取](literature/access.md)开始。公开关键词可直接用 `python research.py find "关键词"` 查询 Crossref。
+
 ## 第一次打开
 
 Windows 下双击根目录的 **open.cmd**。它会重建并打开离线首页，可搜索标题与正文，点开条目直接阅读。也可以在编辑器里从本页进入。首页是只读快照，修改对应的 Markdown 后重新打开。首页包含笔记正文，请勿直接对外分享。

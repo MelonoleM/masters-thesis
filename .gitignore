@@ -18,6 +18,14 @@ Thumbs.db
 *.pem
 *.pfx
 *.token
+*.ovpn
+*.p12
+*.har
+*.kdbx
+*.caj
+cookies.txt
+id_rsa
+id_ed25519
 secrets.*
 # Private sources and local outputs
 /private/
