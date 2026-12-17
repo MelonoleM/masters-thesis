@@ -1,0 +1,5 @@
+# Optional offline reading view
+markdown-it-py==4.0.0
+mdurl==0.1.2
+# Optional PDF text extraction
+pypdf==6.9.1
