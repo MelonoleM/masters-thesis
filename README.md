@@ -72,3 +72,12 @@ python -m venv .venv
 - [协作约定](AGENTS.md)供后续 Codex 会话接续。手工维护的核心是 STATUS.md 和研究记录，生成的 index.html 无需手改。
 - private/、全文、原始与派生数据、运行产物、Word、PDF 等默认忽略。数据目录只追踪说明和两份可共享清单。忽略规则对已跟踪文件无效。提交前检查 `git status` 和 `git diff --cached`，确认没有受限内容。
 - 本地忽略文件不会随 Git 恢复，尤其是 Word 主稿与最终 PDF。按[备份说明](data/README.md)单独保护。不要将账号、密钥、身份信息或未获准共享的原文放入研究笔记。
+
+## Astra 文献工作站
+
+双击 open.cmd 打开离线首页。对话中可直接使用以下两个工位。
+
+- **文献检索调研工位** 用 $astra-survey 或“调研情绪轨迹检索，列出最接近的对照方法”。从 papers.cmd 检索，保存 Q 记录，候选按原文版本去重。
+- **文献精读解析工位** 用 $astra-reading 或“精读 Q004 中 Wu 等的论文，解释表 2”。支持速读、精读、教学、审稿。P 卡保留图表位置、方法与复现条件，关联来源 Q。
+
+[查看检索与阅读指南](literature/README.md)

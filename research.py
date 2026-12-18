@@ -63,6 +63,7 @@ def pages(root):
             "literature/README.md", "studies/README.md", "data/README.md",
             "writing/claims.md", "writing/outline.md", "journal/README.md",
             "src/README.md", "README.md", "DESIGN.md", "AGENTS.md"]
+    docs.extend(f"literature/{s}.md" for s in ("survey", "reading") if (root / "literature" / f"{s}.md").is_file())
     for name in docs:
         yield root / name, "指南"
     for kind, (_, _, label) in KINDS.items():

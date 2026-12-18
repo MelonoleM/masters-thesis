@@ -1,1 +1,5 @@
 材料编号,字段或编码,含义,类型,单位,取值范围,缺失值规则,转换说明
+D001,dialog.annotation.strategy,支持者实际策略,字符串,消息,8类,求助者无,仅作目标或训练案例标签
+D001,dialog.annotation.feedback,求助者阶段反馈,字符串,阶段,1至5,无评分保留空,本轮不用
+D002,dialog.annotation.strategy,模拟系统策略,字符串,消息,9类,用户无,独立任务
+D002,dialog_path,整段路径,原始字段,对话,未映射,保留原值,禁止直接作预测输入

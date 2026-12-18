@@ -1,1 +1,3 @@
 材料编号,版本,来源或授权编号,获取日期,使用范围,本地代号,SHA256,关联研究,备注
+D001,main快照,https://github.com/thu-coai/Emotional-Support-Conversation,2026-12-18,CC BY-NC 4.0 学术研究,ESConv-20261218.json,aa0556c5b330562ba009c1cd5137486bfa2a7255f33225a6524cd58f7efdd9af,S001,CoAI Group 2021 仅本地
+D002,官方dev,https://github.com/FakerBoom/CPsDD,2026-12-18,仅研究,CPsDD-dev-20261218.json,0f210ece70e84b0b637740f2e6c932ede0fa70d6d7053f785cb229f8960a03ba,S001,模拟数据 仅核查开发集

@@ -1,0 +1,4 @@
+interface:
+  display_name: "文献检索调研工位"
+  short_description: "检索中英文文献、核对来源与版本、筛选候选并生成精读清单"
+  default_prompt: "请使用 $astra-survey 调研当前课题，列出关键证据与优先精读问题。"

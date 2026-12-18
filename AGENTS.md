@@ -11,3 +11,9 @@
 - 用 `python research.py new` 对应子命令建记录。修改研究问题、方法或排除标准时写日志，区分事前方案和事后探索。保留必要的 AI 辅助说明，提交前按校方要求核对。
 - 默认只读原始材料。不要把身份信息、全文、凭据或受限材料写入公共笔记、提交记录或外部服务。按当前授权范围处理数据、联网、提交与发布。
 - 结束时按实际进展更新 STATUS.md，给出能执行的下一步。运行 `python research.py check` 和 `python research.py build`，代码改变时再执行 `python -m unittest discover -s tests`。有 .venv 时优先使用其解释器。报告未核实的事项或失败的检查。
+
+## 两个文献工位
+
+- 文献检索调研、查重、筛选和综述时读取 .agents/skills/astra-survey/SKILL.md。
+- 指定论文精读、公式教学、审稿或复现分析时读取 .agents/skills/astra-reading/SKILL.md。
+- 两者都需要时先筛选再精读，Q 与 P 记录双向关联。
