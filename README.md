@@ -6,7 +6,7 @@
 
 新电脑克隆后运行 `python work.py setup`。日常开始用 `python work.py start`，收工前更新[交接](HANDOFF.md)并运行 `python work.py finish`。检查通过后复核文件并提交推送。详见[两地同步](SYNC.md)、[决策记录](DECISIONS.md)和[里程碑](ROADMAP.md)。
 
-查论文从[检索与全文获取](literature/access.md)开始。公开关键词可直接用 `python research.py find "关键词"` 查询 Crossref。
+查论文从[检索与全文获取](literature/access.md)开始。Windows 双击 **papers.cmd**，输入允许公开的关键词，即可查询四个来源并打开本地候选页。仅查 Crossref 可用 `python research.py find "关键词"`。
 
 ## 第一次打开
 

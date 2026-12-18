@@ -23,6 +23,8 @@ Thumbs.db
 *.har
 *.kdbx
 *.caj
+*.ris
+*.enw
 cookies.txt
 id_rsa
 id_ed25519

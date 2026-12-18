@@ -179,8 +179,13 @@ def extract(root, path):
 def main():
     parser = argparse.ArgumentParser(description="硕士课题工作区")
     sub = parser.add_subparsers(dest="action", required=True)
-    lookup = sub.add_parser("find", help="将公开关键词发送至 Crossref，获取候选题录")
-    lookup.add_argument("query")
+    lookup = sub.add_parser("find", help="公开检索，输出 CSV、RIS 与本地阅读页")
+    lookup.add_argument("query", nargs="?")
+    lookup.add_argument("--source", choices=["crossref", "openalex", "semantic", "arxiv", "all"],
+                        default="crossref", help="all 会把检索词发给四个公开数据库")
+    lookup.add_argument("--open", action="store_true", help="在浏览器中打开本地结果页")
+    combine = sub.add_parser("merge-ris", help="离线合并 RIS 或 EndNote 标记文本，按 DOI 去重")
+    combine.add_argument("files", type=Path, nargs="+")
     lookup.add_argument("--limit", type=int, default=8, choices=range(1, 21))
     for name, help_text in [("build", "生成本地首页并补齐目录"), ("check", "检查链接、题录键和已跟踪文件"),
                             ("demo", "单独运行合成示例"), ("hash", "计算 SHA-256"), ("extract", "按页提取 PDF")]:
@@ -193,7 +198,15 @@ def main():
     cmd.add_argument("--key", help="阅读卡对应的题录键")
     args = parser.parse_args()
     if args.action == "find":
-        print("本地候选清单", papers.find(ROOT, args.query, args.limit))
+        query = args.query or input(f"仅限公开关键词（{args.source}）：")
+        dest = papers.find(ROOT, query, args.limit, args.source)
+        print("本地候选清单", dest)
+        if args.open:
+            import webbrowser
+            webbrowser.open(dest.with_suffix(".html").as_uri())
+        return 0
+    if args.action == "merge-ris":
+        print("合并清单", papers.combine(ROOT, args.files))
         return 0
     if args.action == "check":
         return check(ROOT)
