@@ -1,0 +1,328 @@
+﻿行号,来源,题名,首作者字段,年,DOI,公开入口,暂分组,状态
+1,OA0,Implementation of K-Nearest Neighbor in Case-Based Reasoning for Mental Health Diagnosis Systems,Ardian Pamungkas,2025,10.15294/sji.v11i4.19912,https://openalex.org/W7127330394,1,待核
+2,OA0,InfoPsych-MoE: An Information-Theoretic Case-Based Reasoning Mixture-of-Experts Framework for Mental Health Detection,Chuang Yao,2026,,https://openalex.org/W7222988295,2,见Q009
+3,OA0,Case‐based reasoning for predicting the success of therapy,Rosanne Janssen,2014,10.1111/exsy.12074,https://openalex.org/W2162803815,3,见Q009
+4,OA0,Expert System For Diagnosis of Mental Health Disorders in Students Using Case-Based Reasoning Method With a Web-Based Positive Psychology Approach,Udurta Bancin,2024,10.52088/ijesty.v4i4.592,https://openalex.org/W4403582335,4,待核
+5,OA0,Case Based Reasoning for Diagnosing Types of Mental Disorders and Their Treatments,Sri Mulyana,2019,10.1007/978-981-15-0399-3_19,https://openalex.org/W2976043826,5,待核
+6,OA0,Advanced tuberculosis diagnosis system: Integrating case-based reasoning with nearest neighbor algorithm,Amelework Firomsa Wakuma,2024,10.1016/j.ijtb.2024.12.001,https://openalex.org/W4405565149,6,旧轮相同题名或DOI
+7,OA0,Similarity-Based Target Leakage in Case-Based Reasoning for Stress Risk Screening: A Cautionary Demonstration,Jonas Niyitegeka,2026,10.51244/ijrsi.2026.1309000049,https://openalex.org/W7220376499,7,待核
+8,OA0,Expert System for Assessing Anxiety Levels in Toxic Relationships Using the Case-Based Reasoning Method Based On The Web,Intan Putri Ariska,2025,10.35314/th3pr838,https://openalex.org/W4404897647,8,待核
+9,OA0,They Look Like Each Other: Case-based Reasoning for Explainable Depression Detection on Twitter using Large Language Models,Mohammad Saeid Mahdavinejad,2024,10.48550/arxiv.2407.21041,https://openalex.org/W4402534344,9,待核
+10,OA0,Artificial Intelligence'S Role In Predictive Analytics For Patient Mental Health Care,Frestiany Regina Putri,2024,10.47701/icohetech.v5i1.4149,https://openalex.org/W4404890503,10,待核
+11,OA0,Benchmarking AI in Mental Health: A Critical Examination of LLMs Across Key Performance and Ethical Metrics,Rui Yuan,2024,10.1007/978-3-031-78104-9_24,https://openalex.org/W4404893061,11,待核
+12,OA0,Ontology‐Based Case Retrieval in an E‐Mental Health Intelligent Information System,Georgia Kaoura,2020,10.1002/9781119641391.ch8,https://openalex.org/W2971367735,12,待核
+13,OA0,A Processing Model Using Natural Language Processing (NLP) For Narrative Text Of Medical Record For Producing Symptoms Of Mental Disorders,Sri Mulyana,2019,10.1109/icic47613.2019.8985862,https://openalex.org/W3005548888,13,待核
+14,OA0,Choosing a framework for ethical analysis in advanced practice settings: The case for casuistry,Kathryn E. Artnak,1996,10.1016/s0883-9417(96)80082-3,https://openalex.org/W2021471016,14,旧轮相同题名或DOI
+15,OA0,Towards Explainable Depression Detection: A Neurosymbolic Approach to Uncover Social Media Signals with Generative AI,Mohammad Saeid Mahdavinejad,2025,,https://openalex.org/W7238578989,15,待核
+16,OA0,Item-Specific Similarity Assessments for Explainable Depression Screening,Mauricio Gabriel Orozco-del-Castillo,2024,10.1007/978-3-031-63646-2_28,https://openalex.org/W4399932756,16,待核
+17,OA0,Advances in Health and Disease. Volume 101,Maria Schirone,2026,10.52305/cdyo4736,https://openalex.org/W7235482399,17,待核
+18,OA0,A Case-Based Counterfactual Framework for Interpreting Depression Risk Scores,Mauricio Gabriel Orozco-del-Castillo,2026,10.1007/978-3-032-30396-7_13,https://openalex.org/W7166467667,18,待核
+19,OA0,Exploring internet of healthcare things for establishing an integrated care link system in the healthcare industry,HC Wan,2021,10.1177/18479790211019526,https://openalex.org/W3171578598,19,待核
+20,OA0,A HYBRID SERENDIPITY SOCIAL RECOMMENDER MODEL,Ahmad Subhi Zolkafly,2020,10.24191/mjoc.v5i2.9680,https://openalex.org/W3110466581,20,待核
+21,OA0,Introduction and Overview,Eric Levine,2026,10.1891/9780826187697.0001,https://openalex.org/W7239356662,21,待核
+22,OA0,EEG-Based Cognitive Disorder Classification Using Frequency Band Features and Hybrid ML - CBR Approach,Kaladevi Ramar,2025,10.1109/icwite64848.2025.11306963,https://openalex.org/W7117580579,22,待核
+23,OA0,A Music Therapy Model Based on Consortium Blockchain Platform with Evidence and Tracking Efficacy of Hypertension Treatment,Hsing‐Chung Chen,2023,10.1007/978-3-031-46784-4_31,https://openalex.org/W4388097553,23,待核
+24,OA0,A Predictive Analysis of Electronic Healthcare Records for Stroke Symptoms,Pattanapong Chantamit-o-pas,2019,,https://openalex.org/W3036223479,24,待核
+25,OA0,A LITERATURE SURVEY ON COMPUTING METHODS IN PSYCHIATRIC DISORDER,Shivangi Jain,2017,10.26483/ijarcs.v8i8.4653,https://openalex.org/W2765875056,25,待核
+26,OA0,Clinical judgement: Multidisciplinary perspectives,Benjamin Hull Chin-Yee,2018,10.1111/jep.12931,https://openalex.org/W2800234261,26,待核
+27,OA1,SAGE: Self-retrieval-augmented generative LLM for emotional support conversation,Hayeon Yang,2026,10.1016/j.eswa.2026.131524,https://openalex.org/W7128072262,27,见Q009
+28,OA1,ESCRAG-R1: Retrieval-Augmented Reinforcement Learning for Emotional Support Conversation,Weichu Liu,2026,10.18653/2026.findings-emnlp.346,https://openalex.org/W7204206656,28,旧轮相同题名或DOI
+29,OA1,Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support,Qi Chen,2026,10.48550/arxiv.2612.11526,https://openalex.org/W7248780021,29,见Q009
+30,OA1,Empathetic Chatbot with Text-to-Speech for Emotional Support: A Retrieval-Augmented Generation Approach,Tristyanti Yusnitasari,2026,10.47738/jads.v7i4.1577,https://openalex.org/W7241978334,30,待核
+31,OA1,MenoEaze: An Empathetic Retrieval-Augmented Generation Companion for Menopause Management,A. Dharmesh Sai Suraj,2026,10.5281/zenodo.18153689,https://openalex.org/W7118328303,31,待核
+32,OA1,AutismCarebot: An Empathy-Enhanced and Retrieval-Augmented Chatbot for Autistic Users,Shristi Srivastava,2025,,https://openalex.org/W7126527974,32,待核
+33,OA1,Dual-Source Retrieval-Augmented Generation Chatbot for Women’s Health (HerCare): Design and Multimethod Evaluation Study,Kimia Tuz Zaman,2026,10.2196/88549,https://openalex.org/W7165011362,33,待核
+34,OA1,Hybrid NLP Architecture for Crisis-Aware Chatbot Integrating Emotion Classification and Retrieval-Augmented Legal Response Generation,Sandhya Pant,2026,10.3126/injet.v3i2.95508,https://openalex.org/W7165176800,34,待核
+35,OA1,Fahmni at AraHealthQA Track 1: Multi-Agent Retrieval-Augmented Generation and Multi-Label Classification for Arabic Mental Health Q&A,Caroline Sabty,2025,10.18653/v1/2025.arabicnlp-sharedtasks.29,https://openalex.org/W4416037830,35,待核
+36,OA1,EmoDynamiX: Emotional Support Dialogue Strategy Prediction by Modelling MiXed Emotions and Discourse Dynamics,Chenwei Wan,2025,10.18653/v1/2025.naacl-long.81,https://openalex.org/W4411120406,36,旧轮相同题名或DOI
+37,OA1,Towards Multimodal Emotional Support Conversation Systems,Yuqi Chu,2025,10.1109/tmm.2025.3604951,https://openalex.org/W4413926224,37,待核
+38,OA1,FADO: Feedback-Aware Double COntrolling Network for Emotional Support Conversation,Wei Peng,2023,10.1016/j.knosys.2023.110340,https://openalex.org/W4318960851,38,待核
+39,OA1,ES-MemEval: Benchmarking Conversational Agents on Personalized Long-Term Emotional Support,Tiantian Chen,2026,10.1145/3774904.3792143,https://openalex.org/W7127334606,39,待核
+40,OA1,Source Code for an Art-Based Emotional Support Toolkit,Yike Huang,2026,10.7910/dvn/gkbz6g,https://openalex.org/W7220906163,40,待核
+41,OA1,MindBot: Design and Development of an Intelligent AI Chatbot for Emotional Support Systems,Priyanka Kaushik,2026,10.1109/iatmsi68868.2026.11465793,https://openalex.org/W7151581102,41,待核
+42,OA1,GREEN: Generative Retrieval-Enhanced Emotional Support Conversations,Hayeon Yang,2025,10.1177/21582440251395922,https://openalex.org/W4416688850,42,待核
+43,OA1,AI-mediated socio-emotional support for children with autism: a human-supervised framework,Lucia Campitiello,2026,,https://openalex.org/W7216796497,43,待核
+44,OA1,Empathic Dialog Systems for Patient Intake: Balancing Task-Completion and Emotional Support using RAGs,Minoo Shayaninasab,2024,10.1145/3652988.3673968,https://openalex.org/W4405833223,44,待核
+45,OA1,AdMISC: Advanced Multi-Task Learning and Feature-Fusion for Emotional Support Conversation,Xuhui Jia,2024,10.3390/electronics13081484,https://openalex.org/W4394818809,45,待核
+46,OA1,Beyond Semantic Similarity: Appraisal-Guided Chain-of-Thought Reasoning and Retrieval for Multimodal Emotional Support Conversations,Yuqi Chu,2026,10.18653/v1/2026.findings-acl.844,https://openalex.org/W7166874537,46,待核
+47,OA1,Assessing Emotional Support in Generative AI-powered Mental Health Chatbots: A Scoping Review,ZHOU YAN FEI,2026,10.17605/osf.io/7qvka,https://openalex.org/W7236806351,47,待核
+48,OA1,STAR: Strategy-Aware Refinement Module in Multitask Learning for Emotional Support Conversations,Suhyun Lee,2025,10.18653/v1/2025.nlp4pi-1.24,https://openalex.org/W4412944261,48,旧轮相同题名或DOI
+49,OA1,ESCA: An Emotional Support Conversation Agent for Enhancing Reasonable Strategy Planning and Effective Expression,Jing Li,2026,10.1609/aaai.v40i21.38807,https://openalex.org/W7137890065,49,待核
+50,OA1,Strategy-Aware Therapist Imitation for Emotional Support Dialogues: A Reproducible ESConv Study for LLM Response Control,Yifan Zhang,2026,10.23977/aetp.2026.100213,https://openalex.org/W7162659391,50,待核
+51,OA1,RESCUE-BENCH: Towards Relation-Aware Multi-Party Emotional Support Conversation Systems,Association for Computational Linguistics 2026,2026,10.48448/nn26-vh25,https://openalex.org/W7237111448,51,待核
+52,OA1,RESCUE-BENCH: Towards Relation-Aware Multi-Party Emotional Support Conversation Systems,Haichuan Hu,2026,10.18653/2026.findings-aacl.76,https://openalex.org/W7212185928,51,待核
+53,OA1,Multi-Knowledge Aware and Global Strategy Sequence Optimizing Network for Emotional Support Conversation,Qi Jun Xie,2024,10.2139/ssrn.4916836,https://openalex.org/W4399958511,53,旧轮相同题名或DOI
+54,OA1,MAGO: Multi-Knowledge Aware and Global Strategy Sequence Optimizing Network for Emotional Support Conversation,Qing Xie,2024,10.1016/j.neucom.2024.128888,https://openalex.org/W4405045106,54,待核
+55,OA1,Enhancing Emotional Support Conversation with Plug-in Modules for Sequential Strategy Modeling and Strategy-Specialized Generation,Yerin Park,2026,10.18653/2026.findings-emnlp.1746,https://openalex.org/W7224582082,55,旧轮相同题名或DOI
+56,OA1,ID-ESD: A Unified Emotion-Strategy-Response Framework for Indonesian Emotional Support Dialogue Generation,Adhitia Erfina,2026,10.1109/eecsi71504.2026.11801477,https://openalex.org/W7241640323,56,旧轮相同题名或DOI
+57,OA1,Improving Next Stage Prediction in Multi-turn Emotional Support Conversations via Multi-task Learning,Sooin Moon,2025,10.7236/ijasc.2025.14.3.134,https://openalex.org/W7247570977,57,待核
+58,OA1,Empowering Alzheimer’s caregivers with conversational AI: a novel approach for enhanced communication and personalized support,Wordh Ul Hasan,2024,10.1038/s44385-024-00004-8,https://openalex.org/W4404996805,58,待核
+59,OA1,CDST-RAG: Fusing commonsense knowledge and dynamic strategy awareness with targeted retrieval augmentation for empathetic response generation,Zhinan Gou,2026,10.1016/j.eswa.2026.134795,https://openalex.org/W7222795747,59,旧轮相同题名或DOI
+60,OA1,Spiritual Intelligence in AI-Driven Mental Health,Anmol Pandey,2025,10.64388/irev9i6-1712817,https://openalex.org/W7117314285,60,待核
+61,OA1,Designing a Digital Second Brain: An AI-Powered Cognitive Assistant for Memory Support and Daily Living in Alzheimer’s Patients,Ashwini Sapkal,2026,10.3390/engproc2026167030,https://openalex.org/W7248824504,61,待核
+62,OA1,DFA-RAG: Conversational Semantic Router for Large Language Model with Definite Finite Automaton,Yiyou Sun,2024,10.48550/arxiv.2402.04411,https://openalex.org/W4391670886,62,待核
+63,OA1,"Enhancing Distance Learning through AI-Powered Voice-Based Virtual Office Hours: A Case Study in an Innovation, Entrepreneurship, and Sustainability Course",Enass Khalil Alquqa,2026,10.1007/978-981-95-8824-4_11,https://openalex.org/W7140688312,63,待核
+64,OA1,LLM-Powered Multimodal AI Conversations for Diabetes Prevention,Dung Kim Thi Dao,2024,10.1145/3643479.3662049,https://openalex.org/W4399452994,64,待核
+65,OA1,Behavioral Psychology of Large Language Models: Hallucination Induced by People-Pleasing Mechanism,Ling Liu,2026,10.5281/zenodo.21188630,https://openalex.org/W7167358662,65,待核
+66,OA1,"Construction, Validation and Performance Comparison of a Large Language Model Agent for Type 1 Diabetes Self-Management Support Among Adolescents: A Development Study (Preprint)",Jundi Yang,2026,10.2196/preprints.96816,https://openalex.org/W7148538041,66,待核
+67,OA1,From the Studio to Academia: Design and Evaluation of a Knowledge-Augmented GenAI System to Empower Design Undergraduates' Design Research Writing,Wenchen Guo,2026,10.1145/3772363.3799095,https://openalex.org/W7153791872,67,待核
+68,OA1,CHATBOT EDUCATIVO CON ARQUITECTURA HÍBRIDA RAG Y APOYO SOCIOEMOCIONAL PARA LA TUTORÍA UNIVERSITARIA,Leonardo Miguel Moreno-Villalba,2026,10.37572/edart_30092626017,https://openalex.org/W7214910052,68,待核
+69,OA1,Unveiling the Potential of Large Language Models in Transforming Chronic Disease Management: Mixed Methods Systematic Review,Caixia Li,2025,10.2196/70535,https://openalex.org/W4408613215,69,待核
+70,OA1,Abroad Compass: A Multi-Agent Assistant for International Student Relocation,Arya Mandhare,2026,10.5281/zenodo.20176294,https://openalex.org/W7161156299,70,待核
+71,OA1,Large Language Model Can Be a Foundation for Hidden Rationale-Based Retrieval,Luo Ji,2025,10.1007/978-3-031-88714-7_27,https://openalex.org/W4409183263,71,待核
+72,OA1,Generative AI for Mental Healthcare: A Review and the CARE Reference Framework,Swati K,2026,10.1109/idicaihei70421.2026.11820376,https://openalex.org/W7252136451,72,待核
+73,OA1,Human-Centred LLMs in Personalized Healthcare: A Survey,Giordano de Pinho Souza,2026,10.1007/978-3-032-16454-4_24,https://openalex.org/W7128740702,73,待核
+74,OA1,"AI Persona-Based Student Counseling Chatbot Using Large Language Model, RAG, and Prompt Engineering",Vina Zahrotun Nazah,2026,10.35194/mji.v18i1.6449,https://openalex.org/W7167586857,74,待核
+75,OA1,Multi-Agentic Adaptive Mental Health Companion: Personalized Support for Emotional Health,Ambareesha Vittal,2025,10.5220/0014813200004938,https://openalex.org/W7214754877,75,待核
+76,OA1,"AI Companions for Young Adult Caregivers: Practical Advice, Emotional Depth, and the Limits of Metric Evaluation",Trizal Garg,2026,10.48550/arxiv.2611.23147,https://openalex.org/W7236369094,76,待核
+77,OA1,Personalizando o suporte à saúde mental: uma abordagem baseada em recuperação com llms para o desenvolvimento de agentes conversacionais,Rafael Vinicius Polato Passador,2026,,https://openalex.org/W7240138035,77,待核
+78,OA1,VygotEA: A Hybrid AI System for Adaptive Socioemotional Support in Students with ASD,Ana Cláudia de Souza,2026,10.1007/978-3-032-39892-5_4,https://openalex.org/W7215093074,78,待核
+79,OA1,Reimagining Career Counseling in India: Large Language Models as Catalysts for Accessible Guidance,M. B. Yashoda,2026,10.1007/978-3-032-20612-1_18,https://openalex.org/W7169052165,79,待核
+80,OA1,"The Rise, Challenges, and Path to Standardized Development of Generative AI-Empowered Mental Health Services in Higher Education",Ji Yanyun,2026,10.12677/ap.2026.1610487,https://openalex.org/W7223119570,80,待核
+81,OA1,Identifying key user experience and technical features for sustained use of unguided chatbots for health-related behavior change: a systematic review,Fatima Sayed,2026,10.1093/jamia/ocag044,https://openalex.org/W7155706981,81,待核
+82,OA1,A Conversational Agent for Providing Personalized Preexposure Prophylaxis (PrEP) Support: Protocol for Chatbot Implementation and Evaluation,Fatima Sayed,2026,10.2196/79966,https://openalex.org/W4411959249,82,待核
+83,OA1,"Immersive, Interactive, Intelligent Patient Educational System for Venous Thromboembolism (ChatVTE): Development and Validation Study",Binbin Liu,2026,10.2196/82775,https://openalex.org/W7136031233,83,待核
+84,OA1,"One Question, Four Voices: How Advice for Alzheimer's Caregiving Differs Between Caregivers, Clinicians, and Large Language Models",Congning Ni,2026,10.1145/3816980,https://openalex.org/W7214097326,84,待核
+85,OA1,Multiturn Large Language Model–Based Conversational Agents for Patients With Cancer and Caregivers: Scoping Review,Yeongrok Jeong,2026,10.2196/96241,https://openalex.org/W7165005851,85,待核
+86,OA1,Applications of generative artificial intelligence in clinical nursing: a scoping review,xiaowen Tan,2026,10.1186/s12912-026-05697-3,https://openalex.org/W7238726893,86,待核
+87,OA1,Evaluating Large Language Model–Generated Virtual Hypertension Patients as Proxies for Real Patient Perspectives: Comparative Study,Yijun Wang,2026,10.2196/107865,https://openalex.org/W7239434988,87,待核
+88,OA1,Development and Evaluation of a Q&A Chatbot for High School Integrated Science using Open-Source LLM and RAG,Gyeongmo Min,2025,,https://openalex.org/W7169936335,88,待核
+89,OA1,Toward Real-World Chinese Psychological Support Dialogues: CPsDD Dataset and a Co-Evolving Multi-Agent System,Yuanchen Shi,2025,10.48550/arxiv.2507.07509,https://openalex.org/W4416284936,89,待核
+90,OA1,Simulating Human-Like Counseling: A Path- and Scenario-Guided Framework for Psychological Support Dialogue,Yuanchen Shi,2026,10.1609/aaai.v40i21.38825,https://openalex.org/W7138173188,90,见Q009
+91,OA1,Simulating Human-Like Counseling: A Path- and Scenario-Guided Framework for Psychological Support Dialogue,Association for Artificial Intelligence 2026,2026,10.48448/g4td-ac73,https://openalex.org/W7128678450,90,见Q009
+92,OA2,Predicting change for individual psychotherapy clients on the basis of their nearest neighbors.,Wolfgang Lutz,2005,10.1037/0022-006x.73.5.904,https://openalex.org/W2062667860,92,待核
+93,OA2,Nurse therapists in behavioural psychotherapy.,Isaac Meyer Marks,1975,10.1136/bmj.3.5976.144,https://openalex.org/W2057756724,93,旧轮相同题名或DOI
+94,OA2,PATIENTS' EXPECTANCIES AND RELEARNING AS FACTORS DETERMINING IMPROVEMENT IN PSYCHOTHERAPY,Jerome David Frank,1959,10.1176/ajp.115.11.961,https://openalex.org/W2009937830,94,待核
+95,OA2,Group Psychotherapy for Sexual Maladjustments,Samuel B. Hadden,1968,10.1176/ajp.125.3.327,https://openalex.org/W4300409023,95,待核
+96,OA2,Predicting personalized process-outcome associations in psychotherapy using machine learning approaches—A demonstration,Julian A. Rubel,2019,10.1080/10503307.2019.1597994,https://openalex.org/W2925010062,96,旧轮相同题名或DOI
+97,OA2,The Cost-Effectiveness of Psychotherapy for the Major Psychiatric Diagnoses,Susan G. Lazar,2014,10.1521/pdps.2014.42.3.423,https://openalex.org/W2140657614,97,旧轮相同题名或DOI
+98,OA2,Group Psychotherapy with Depressed Women,Paul B. W. Miller,1966,10.1176/ajp.123.6.701,https://openalex.org/W2041515745,98,待核
+99,OA2,Psychotherapy process in the National Institute of Mental Health Treatment of Depression Collaborative Research Program.,J. Stuart Ablon,1999,10.1037/0022-006x.67.1.64,https://openalex.org/W2114904799,99,待核
+100,OA2,Psychotherapy of Schizophrenia: What Happens to Treatment Dropouts,Howard M. Katz,1984,10.1097/00005053-198406000-00003,https://openalex.org/W4299607491,100,旧轮相同题名或DOI
+101,OA2,Predicting patients who will drop out of out-patient psychotherapy using machine learning algorithms,Björn Bennemann,2022,10.1192/bjp.2022.17,https://openalex.org/W4213263638,101,待核
+102,OA2,Computational Psychotherapy System for Mental Health Prediction and Behavior Change with a Conversational Agent,Tine Kolenik,2024,10.2147/ndt.s417695,https://openalex.org/W4405335366,102,待核
+103,OA2,Effects of Expression Recognition with Machine and Deep Learning Algorithms on Psychotherapy,Gülay Çiçek,2025,10.1109/icecer65523.2025.11401299,https://openalex.org/W7131375097,103,待核
+104,OA2,ASSESSMENT FOR PSYCHOTHERAPY (CONTD): III. THE PSYCHODYNAMIC ASSESSMENT AND PSYCHOTHERAPEUTIC FORECASTING,Lynn Parker,1995,10.1201/b13307-25,https://openalex.org/W4243610503,104,待核
+105,OA2,Bridging the feedback implementation gap: A comparison of empirical and rational decision rules in naturalistic psychotherapy,Stephan Ramsperger,2024,10.1080/10503307.2024.2334047,https://openalex.org/W4394748960,105,待核
+106,OA2,Structured Techniques for Handling Loss and Addition of Members in Adolescent Psychotherapy Groups,Billie Farmer Corder,1981,10.1177/027243168100100411,https://openalex.org/W2132638382,106,待核
+107,OA2,Randomized controlled trial to evaluate the effects of personalized prediction and adaptation tools on treatment outcome in outpatient psychotherapy: study protocol,Wolfgang Lutz,2017,10.1186/s12888-017-1464-2,https://openalex.org/W2745971729,107,旧轮相同题名或DOI
+108,OA2,"P.2.d.019 Prefrontal oscillation associated with randomised, placebo-controlled treatment with agomelatine and psychotherapy",Bartosz Łoza,2010,10.1016/s0924-977x(10)70572-1,https://openalex.org/W2003669381,108,待核
+109,OA2,Optimizing Outcomes in Psychotherapy for Anxiety Disorders Using Smartphone-Based and Passive Sensing Features: Protocol for a Randomized Controlled Trial,Miriam Müller-Bardorff,2024,10.2196/42547,https://openalex.org/W4306961081,109,待核
+110,OA2,Features of Outcome Feedback Tools that Enhance Clinician Appeal and Adoption in Routine Psychotherapy Settings: a Systematic Review,Jaime Delgadillo,2026,,https://openalex.org/W7165252662,110,待核
+111,OA2,"The probability of treatment success, failure and duration—what can be learned from empirical data to support decision making in clinical practice?",Wolfgang Lutz,2006,10.1002/cpp.496,https://openalex.org/W2028150347,111,待核
+112,OA2,A Therapist-Facing Session Copilot for Live Counseling Support: Reasoning-Guided Retrieval and Ranking from Multi-Turn Counseling Dialogues,Yifan Zhang,2025,10.51903/jtie.v4i2.547,https://openalex.org/W7165575799,112,待核
+113,OA2,An Analysis of Suicide at a Training Center,Victor R. Bloom,1967,10.1176/ajp.123.8.918,https://openalex.org/W2013665844,113,待核
+114,OA2,Matching research and practice: Prediction of individual patient progress and dropout risk for basic routine outcome monitoring,Kaline Mütze,2021,10.1080/10503307.2021.1930244,https://openalex.org/W3163933181,114,待核
+115,OA2,Natural language processing of clinical mental health notes may add predictive value to existing suicide risk models,Maxwell Levis,2020,10.1017/s0033291720000173,https://openalex.org/W3008864515,115,待核
+116,OA2,Predicting Students’ Transformation to Maximum Depressive Disorder and Level of Suicidal Tendency,G. Suryanarayana,2020,10.1007/978-981-15-7961-5_111,https://openalex.org/W3092137895,116,待核
+117,OA2,Non-linear EEG analyses predict non-response to rTMS treatment in major depressive disorder,Martijn Arns,2013,10.1016/j.clinph.2013.11.022,https://openalex.org/W2033970621,117,待核
+118,OA2,PERFORMANCE EVALUATION OF VARIOUS STATISTICAL CLASSIFIERS IN DETECTING THE DISEASED CITRUS LEAVES,Sudheer Reddy Bandi,2013,,https://openalex.org/W2185062239,118,待核
+119,OA2,Trait anxiety reductions in a substance abuse population trained in stress management,Edward A. Charlesworth,1982,10.1002/1097-4679(198210)38:4<764::aid-jclp2270380412>3.0.co;2-8,https://openalex.org/W2070682209,119,旧轮相同题名或DOI
+120,OA2,Mental Health Tracker – AI Enabled Depression Level Detector,Amruta Chandrakant Amune,2025,10.2991/978-94-6463-858-5_9,https://openalex.org/W4415763624,120,待核
+121,OA2,Effect of cognitive retraining treatment in mild to moderate depressive disorders,Aarzoo Gupta,2023,10.1186/s41155-023-00269-9,https://openalex.org/W4386818018,121,待核
+122,OA2,DRD4 VNTR 4/4 homozygosity as a genetic biomarker for treatment selection in patients with schizophrenia,Hao-Ming Yang,2023,10.1016/j.ajp.2023.103831,https://openalex.org/W4388452242,122,待核
+123,OA2,Natural language processing for cognitive therapy: Extracting schemas from thought records,Franziska Burger,2021,10.1371/journal.pone.0257832,https://openalex.org/W3207821200,123,待核
+124,OA2,A target trial emulation of a multi-center non-inferiority randomized trial comparing Trauma-Focused Psychodynamic Therapy (TF-PDT) with Dialectical Behavior Therapy for PTSD (DBT-PTSD) for patients with complex post-traumatic stress disorder: study protocol,David Riedl,2026,10.17605/osf.io/4yjqm,https://openalex.org/W7166727421,124,待核
+125,OA2,Investigation of the impact of cross-frequency coupling on the assessment of depression severity through the analysis of resting state EEG signals,Parisa Raouf,2024,10.1016/j.bspc.2024.106392,https://openalex.org/W4396997860,125,待核
+126,OA2,"A Predictive ML Model of Self‑Compassion, Shame‑Proneness, and Emotion Regulation Strategies in Counseling Outcomes",Padma Dolderer,2026,10.61838/kman.jarac.5205,https://openalex.org/W7160301783,126,待核
+127,OA2,Processes of change after a sudden gain and relation to treatment outcome—Evidence for an upward spiral.,Felix Wucherpfennig,2017,10.1037/ccp0000263,https://openalex.org/W2774164668,127,旧轮相同题名或DOI
+128,OA2,Treatment for delayed stress response,May Annexton,1978,10.1001/jama.1978.03290180022008,https://openalex.org/W2082333584,128,待核
+129,OA2,A large-scale evaluation of provider-patient matching in an employer-sponsored mental health program,Emily J Ward,2026,10.1038/s44184-026-00215-4,https://openalex.org/W7161949097,129,旧轮相同题名或DOI
+130,OA2,Evaluation of Machine Learning Algorithms for Classification of Visual Stimulation-Induced EEG Signals in 2D and 3D VR Videos,Mingliang Zuo,2025,10.3390/brainsci15010075,https://openalex.org/W4406463775,130,待核
+131,OA2,Incremental Impact of a Suicide Ideation Diagnosis on Veteran Suicide Risk: A Propensity Score-Matched Analysis,John Pallas,2024,10.31234/osf.io/7ejdc,https://openalex.org/W4396702240,131,旧轮相同题名或DOI
+132,OA2,Informing Human Trafficking Clinical Care Through Two Systematic Reviews on Sexual Assault and Intimate Partner Violence,Blaine Menon,2018,10.1177/1524838018809729,https://openalex.org/W2900756054,132,待核
+133,OA2,Outcomes of Acute Partial Hospital Treatment: Comparison of Two Programs and a Waiting List Control,Paul B. Lieberman,2017,10.1097/pra.0000000000000271,https://openalex.org/W2914138365,133,待核
+134,OA2,Re: “Cannabidiol in the Treatment of Post-Traumatic Stress Disorder: A Case Series” by Elms et al. (J Altern Complement Med 2019;25:392–397. DOI: 10.1089/acm.2018.0437),Elizabeth B. Stuyt,2019,10.1089/acm.2019.0380,https://openalex.org/W2996099608,134,待核
+135,OA2,Vulvodynia (chronic vulval pain),Michal Braunstein,2026,10.1136/bmj-2025-086038,https://openalex.org/W7124464775,135,待核
+136,OA2,Critical Differences in the Treatment of Depressive Symptoms in Narcissistic and Depressive Personalities,Brady C. Malone,2021,10.18103/mra.v9i4.2355,https://openalex.org/W3153459734,136,待核
+137,OA2,How Big Is Big Enough? Thinking About Contralateral Prophylactic Mastectomy,Stephen G. Pauker,2014,10.1093/jnci/dju175,https://openalex.org/W2159337560,137,待核
+138,OA2,Opening Doors of Perception: Psychedelic Drugs and End-of-Life Care,Norra MacReady,2012,10.1093/jnci/djs468,https://openalex.org/W2073079459,138,待核
+139,OA2,STAR*D: The Clinical Trial That Keeps on Giving,Jun Yan,2009,10.1176/pn.44.23.psychnews_44_23_029,https://openalex.org/W1991368182,139,待核
+140,OA2,Can Machine Learning Approaches Lead Toward Personalized Cognitive Training?,Reut Shani,2019,10.3389/fnbeh.2019.00064,https://openalex.org/W2934800302,140,待核
+141,OA2,"Practice Guidelines for Cancer Pain Management: A Report by the American Society of Anesthesiologists Task Force on Pain Management, Cancer Pain Section",F. Michael Ferrante,1996,10.1097/00000542-199605000-00029,https://openalex.org/W3153194273,141,待核
+142,OA2,JOURNAL SCAN,,2001,10.1097/01.cot.0000285850.16219.aa,https://openalex.org/W4210578031,142,待核
+143,OA4,"Empathy, similarity, and self-satisfaction.",Howard M. Halpern,1955,10.1037/h0043664,https://openalex.org/W1987496400,143,待核
+144,OA4,Modeling Empathic Similarity in Personal Narratives,Jocelyn J Shen,2023,10.18653/v1/2023.emnlp-main.383,https://openalex.org/W4389518713,144,旧轮相同题名或DOI
+145,OA4,Beyond disposition: The processing consequences of explicit and implicit invocations of empathy,Hidetsugu Komeda,2013,10.1016/j.actpsy.2013.01.002,https://openalex.org/W2089241029,145,待核
+146,OA4,Consumer Attitudes towards Short Videos in Social Media Platforms,Galina Ilieva,2026,10.17632/vhzzfj8hdf,https://openalex.org/W7119082581,146,待核
+147,OA4,The ‘genderman’: (re)negotiating militarized masculinities when ‘doing gender’ at NATO,Matthew Hurley,2016,10.1080/23337486.2016.1264108,https://openalex.org/W2564200175,147,待核
+148,OA4,The cognitive antecedents of empathic responding,Benjamin M. P. Cuff,2015,,https://openalex.org/W2404023106,148,待核
+149,OA4,Extreme-user conditions to enhance design creativity and empathy- application using visual impairment,Sujithra Raviselvam,2022,10.1080/21650349.2021.2024093,https://openalex.org/W4210434900,149,待核
+150,OA4,Toxic Text in Personas: An Experiment on User Perceptions,Joni O. Salminen,2021,10.17705/1thci.00157,https://openalex.org/W4205249164,150,待核
+151,OA4,Understanding the drivers of energy network formation in interpersonal communication in the workplace: a qualitative analysis,Mansour Irandoost,2025,10.1504/ijlic.2025.146008,https://openalex.org/W4409905792,151,待核
+152,OA4,Generating Place-Based Compromises Between Two Points of View,Sumanta Bhattacharyya,2026,10.48550/arxiv.2604.24536,https://openalex.org/W7157019768,152,待核
+153,OA4,KOMUNIKASI ORGANISASI DALAM UPAYA MEMBANGUNIKLIM SUPPORTIVENESS(STUDI DESKRIPTIF PADA HOTEL INNA GARUDA YOGYAKARTA),Widyasari Prastyaningrum,2014,,https://openalex.org/W1571138265,153,待核
+154,OA4,Perkembangan Penalaran Moral Anak Laki-Laki dan Perempuan di Madrasah Ibtidaiyah Dhiya El Haq Cirebon,Ahmad Azis Badruudin Abdussallam Ahmad Azis,2025,10.54213/tsaqafatuna.v7i1.581,https://openalex.org/W4414393845,154,待核
+155,OA4,The same conflicts but different framing : The Middle Eastern conflicts in Religious Education and Civics,Karin Kittelmann Flensner,2019,,https://openalex.org/W2993790500,155,待核
+156,OA4,"Identity development: The links between coping style, sibling relationships, and parenting style",Marie Carmelita Lomeo,1998,,https://openalex.org/W87977074,156,待核
+157,OA4,"""Impact of Influencer Persona Perception on Impulse Buying Behaviour in the Fashion Industry, with Special Reference to Generation Z in Sri Lanka: The Mediating Role of Perceived Value""",W G R T Nawanjana Gamlath,2026,10.64920/srcm26037,https://openalex.org/W7167026893,157,待核
+158,OA4,Understanding the Effectiveness of Chatbots for College Students’ Stress Management: The Impact of Perceived Support Provider Identity and Self-Disclosure Type,Rachel McKenzie,2026,,https://openalex.org/W7213477398,158,待核
+159,OA4,Perkembangan Penalaran Moral Anak Laki-laki dan Perempuan di Madrasah Ibtidaiyah Dhiya El Haq Cirebon,Ahmad Azis Badruudin Abdussallam Ahmad Azis,2025,10.54213/jieco.v5i1.582,https://openalex.org/W4415139714,154,待核
+160,EPMC,A large-scale evaluation of provider-patient matching in an employer-sponsored mental health program.,Ward EJ,2026,10.1038/s44184-026-00215-4,https://europepmc.org/article/MED/42168544,129,旧轮相同题名或DOI
+161,EPMC,From Theory to Practice: A Transtheoretical Treatment and Training Model (4TM).,Lutz W,2024,10.32872/cpe.12421,https://europepmc.org/article/MED/39118650,161,待核
+162,EPMC,The Trier Treatment Navigator (TTN) in action: Clinical case study on data-informed psychological therapy.,Schaffrath J,2022,10.1002/jclp.23362,https://europepmc.org/article/MED/35435255,162,待核
+163,EPMC,DRD4 VNTR 4/4 homozygosity as a genetic biomarker for treatment selection in patients with schizophrenia.,Yang HM,2024,10.1016/j.ajp.2023.103831,https://europepmc.org/article/MED/37988928,122,待核
+164,EPMC,Predicting patients who will drop out of out-patient psychotherapy using machine learning algorithms.,Bennemann B,2022,10.1192/bjp.2022.17,https://europepmc.org/article/MED/35177132,101,待核
+165,EPMC,The Application of the Gestalt Theory in Music Psychotherapy for Piano.,Cai F.,2022,10.1155/2022/2119111,https://europepmc.org/article/MED/35711610,165,待核
+166,EPMC,Matching research and practice: Prediction of individual patient progress and dropout risk for basic routine outcome monitoring.,Mütze K,2022,10.1080/10503307.2021.1930244,https://europepmc.org/article/MED/34016015,114,待核
+167,EPMC,Predicting personalized process-outcome associations in psychotherapy using machine learning approaches-A demonstration.,Rubel JA,2020,10.1080/10503307.2019.1597994,https://europepmc.org/article/MED/30913982,96,旧轮相同题名或DOI
+168,EPMC,Incremental Impact of a Suicide Ideation Diagnosis on Veteran Suicide Risk: A Propensity Score-Matched Analysis,Pallas J.,2024,10.31234/osf.io/7ejdc,https://europepmc.org/article/PPR/PPR849422,131,旧轮相同题名或DOI
+169,EPMC,Natural language processing of clinical mental health notes may add predictive value to existing suicide risk models.,Levis M,2021,10.1017/s0033291720000173,https://europepmc.org/article/MED/32063248,115,待核
+170,EPMC,Predicting change for individual psychotherapy clients on the basis of their nearest neighbors.,Lutz W,2005,10.1037/0022-006x.73.5.904,https://europepmc.org/article/MED/16287390,92,待核
+171,EPMC,Randomized controlled trial to evaluate the effects of personalized prediction and adaptation tools on treatment outcome in outpatient psychotherapy: study protocol.,Lutz W,2017,10.1186/s12888-017-1464-2,https://europepmc.org/article/MED/28836954,107,旧轮相同题名或DOI
+172,EPMC,The cost-effectiveness of psychotherapy for the major psychiatric diagnoses.,Lazar SG.,2014,10.1521/pdps.2014.42.3.423,https://europepmc.org/article/MED/25211432,97,旧轮相同题名或DOI
+173,EPMC,Processes of change after a sudden gain and relation to treatment outcome-Evidence for an upward spiral.,Wucherpfennig F,2017,10.1037/ccp0000263,https://europepmc.org/article/MED/29189035,127,旧轮相同题名或DOI
+174,EPMC,Psychotherapy of schizophrenia. What happens to treatment dropouts.,Katz HM,1984,,https://europepmc.org/article/MED/6544804,100,旧轮相同题名或DOI
+175,EPMC,Trait anxiety reductions in a substance abuse population trained in stress management.,Charlesworth EA,1982,10.1002/1097-4679(198210)38:4<764::aid-jclp2270380412>3.0.co;2-8,https://europepmc.org/article/MED/7174809,119,旧轮相同题名或DOI
+176,EPMC,Nurse therapists in behavioural psychotherapy.,Marks IM,1975,10.1136/bmj.3.5976.144,https://europepmc.org/article/MED/1139262,93,旧轮相同题名或DOI
+177,Scopus,Sociodemographic Biases in Medical Decision-Making,,,,,177,待核
+178,Scopus,PsyAgent: A Dual-Agent Collaborative Framework Integrating Retrieval and Reasoning for Psychological Issue Classification,,,,,178,待核
+179,Scopus,Enhancing Pharmacy Education Through Generative Artificial Intelligence: A Case-Based Study for Smoking Cessation Training,,,,,179,待核
+180,Scopus,A Case-Based Counterfactual Framework for Interpreting Depression Risk Scores,,,,,18,待核
+181,Scopus,A Forward-Chaining Expert System for Multi-Dataset Mental-Health Assessment and Personalised Behaviour and Recommendations,,,,,181,待核
+182,Scopus,Advanced tuberculosis diagnosis system: Integrating case-based reasoning with nearest neighbor algorithm,,,,,6,旧轮相同题名或DOI
+183,Scopus,SupportPrim CDSS: A clinical decision support system architecture based on microservices for non-specific musculoskeletal disorders,,,,,183,待核
+184,Scopus,Benchmarking AI in Mental Health: A Critical Examination of LLMs Across Key Performance and Ethical Metrics,,,,,11,待核
+185,Scopus,Path-Aware Knowledge Injection for Fine-Grained Emotion Recognition in Mental Health Counseling,,,,,185,待核
+186,Scopus,Towards Explainable Depression Detection: A Neurosymbolic Approach to Uncover Social Media Signals with Generative AI,,,,,15,待核
+187,Scopus,EEG-Based Cognitive Disorder Classification Using Frequency Band Features and Hybrid ML - CBR Approach,,,,,22,待核
+188,Scopus,"44th SGAI International Conference on Innovative Techniques and Applications of Artificial Intelligence, SGAI 2024",,,,,188,待核
+189,Scopus,"44th SGAI International Conference on Innovative Techniques and Applications of Artificial Intelligence, SGAI 2024",,,,,188,待核
+190,Scopus,A fusion architecture to deliver multipurpose mobile health services,,,,,190,待核
+191,Scopus,COMBINATION OF CASE-BASED REASONING AND CERTAINTY FACTOR FOR DETECTION OF BABY BLUES SYNDROME,,,,,191,待核
+192,Scopus,Expert System For Diagnosis of Mental Health Disorders in Students Using Case-Based Reasoning Method With a Web-Based Positive Psychology Approach,,,,,4,待核
+193,Scopus,Item-Specific Similarity Assessments for Explainable Depression Screening,,,,,16,待核
+194,Scopus,A Music Therapy Model Based on Consortium Blockchain Platform with Evidence and Tracking Efficacy of Hypertension Treatment,,,,,23,待核
+195,Scopus,Cognitive and Behavioral Models of Mental Function and Behavior,,,,,195,待核
+196,Scopus,Utilizing natural language processing in case-based reasoning for diagnosing and managing schizophrenia disorder,,,,,196,待核
+197,Scopus,Exploring internet of healthcare things for establishing an integrated care link system in the healthcare industry,,,,,19,待核
+198,Scopus,Ontology-Based Case Retrieval in an E-Mental Health Intelligent Information System,,,,,12,待核
+199,Scopus,A Processing Model Using Natural Language Processing (NLP) For Narrative Text Of Medical Record For Producing Symptoms Of Mental Disorders,,,,,13,待核
+200,Scopus,Case Based Reasoning for Diagnosing Types of Mental Disorders and Their Treatments,,,,,5,待核
+201,Scopus,A Framework of Counseling System for Student Guardianship using Case Based Reasoning (CBR) Inference,,,,,201,待核
+202,Scopus,SPECs: Student Performance Evaluation and Counselling Supporting System,,,,,202,待核
+203,Scopus,Chest X-ray image analysis: A vision of logic programming,,,,,203,待核
+204,Scopus,Case-based system model for counseling students,,,,,204,待核
+205,Scopus,Logic-Based Therapy and Everyday Emotions: A Case-Based Approach,,,,,205,待核
+206,Scopus,Case-based reasoning for predicting the success of therapy,,,,,3,见Q009
+207,Scopus,How to construct a case of Alzheimer's disease in three languages: Case-based reasoning in narrative gerontology,,,,,207,待核
+208,Scopus,Knowledge acquisition for life counseling,,,,,208,待核
+209,Scopus,Psychiatric diagnosis in the age of industrial medicine | Le diagnostic psychiatrique à l'ère de la médecine industrielle,,,,,209,待核
+210,Scopus,"The study of learning method of ""communication principle""",,,,,210,待核
+211,Scopus,A personalized counseling system using case-based reasoning with neural symbolic feature weighting (CANSY),,,,,211,待核
+212,Scopus,"Usage of nearest neighborhood, decision tree and Bayesian classification techniques in development of weight management counseling system",,,,,212,待核
+213,Scopus,Practising Ethically: Values-Based Practice and Ethics - Working Together to Support Person-Centred and Multidisciplinary Mental Health Care,,,,,213,待核
+214,Scopus,Case-based reasoning and neural network based expert system for personalization,,,,,214,待核
+215,Scopus,Active systems observations and medical information: A single case study of measurement of personal and empathic processes,,,,,215,待核
+216,Scopus,Choosing a framework for ethical analysis in advanced practice settings: The case for casuistry,,,,,14,旧轮相同题名或DOI
+217,ACM,How human-AI collaboration illuminates mental health care,,,,,217,待核
+218,ACM,"Tweets similarity classification based on Machine Learning Algorithms, TF-IDF and the Dynamic Case Based Reasoning",,,,,218,待核
+219,ACM,"(A)I Am Not a Lawyer, But...: Engaging Legal Experts towards Responsible LLM Policies for Legal Advice",,,,,219,待核
+220,ACM,Intelligent jurisprudence research,,,,,220,待核
+221,ACM,A Comparative Study of Older and Younger Adults Using Solution-Focused Brief Therapy with an Active Listening Counseling Robot,,,,,221,待核
+222,ACM,IH '26: Proceedings of the 2026 ACM Interactive Health Conference,,,,,222,待核
+223,ACM,Current State of Text Sentiment Analysis from Opinion to Emotion Mining,,,,,223,待核
+224,ACM,How Can AI Augment Access to Justice? Public Defenders' Perspectives on Responsible AI Adoption,,,,,224,待核
+225,ACM,Personalised AI Coaching Technology: A Systematic Mapping Review,,,,,225,待核
+226,ACM,HBD '26: Proceedings of the 2026 2nd International Conference on Health Big Data,,,,,226,待核
+227,ACM,ICBDIE '25: Proceedings of the 2025 International Conference on Big Data and Informatization Education,,,,,227,待核
+228,ACM,"FAccT '26: Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency",,,,,228,待核
+229,ACM,AIFE '26: Proceedings of the 2026 3rd International Conference on Artificial Intelligence and Future Education,,,,,229,待核
+230,ACM,MuC '24: Proceedings of Mensch und Computer 2024,,,,,230,待核
+231,ACM,Voicing Suggestions and Enabling Reflection: Results of an Expert Discussion on Proactive Assistants for Time Management,,,,,231,待核
+232,ACM,Location matching on shaky grounds: Re-evaluating algorithms for refugee allocation,,,,,232,待核
+233,ACM,Counterfactual Explanations and Algorithmic Recourses for Machine Learning: A Review,,,,,233,待核
+234,ACM,Improving Clinical Decision Making With a Two-Stage Recommender System,,,,,234,待核
+235,ACM,"UMAP Adjunct '24: Adjunct Proceedings of the 32nd ACM Conference on User Modeling, Adaptation and Personalization",,,,,235,待核
+236,ACM,Clinician-Facing AI in the Wild: Taking Stock of the Sociotechnical Challenges and Opportunities for HCI,,,,,236,待核
+237,WOS,Benchmarking AI in Mental Health: A Critical Examination of LLMs Across Key Performance and Ethical Metrics,,,,,11,待核
+238,WOS,They Look Like Each Other: Case-based Reasoning for Explainable Depression Detection on Twitter using Large Language Models,,,,,9,待核
+239,WOS,Case-based reasoning for predicting the success of therapy,,,,,3,见Q009
+240,WOS,Towards Explainable Depression Detection: A Neurosymbolic Approach to Uncover Social Media Signals with Generative AI,,,,,15,待核
+241,WOS,Expert System for Assessing Anxiety Levels in Toxic Relationships Using the Case-Based Reasoning Method Based On The Web,,,,,8,待核
+242,WOS,A Case-Based Counterfactual Framework for Interpreting Depression Risk Scores,,,,,18,待核
+243,WOS,Similarity-Based Target Leakage in Case-Based Reasoning for Stress Risk Screening: A Cautionary Demonstration,,,,,7,待核
+244,WOS,Item-Specific Similarity Assessments for Explainable Depression Screening,,,,,16,待核
+245,WOS,A Framework of Counseling System for Student Guardianship using Case Based Reasoning (CBR) Inference,,,,,201,待核
+246,WOS,A personalized counseling system using case-based reasoning with neural symbolic feature weighting (CANSY),,,,,211,待核
+247,WOS,Case-based System Model for Counseling Students,,,,,204,待核
+248,WOS,KONSEP SKEMA SISTEM CERDAS BUATAN KONSELING MAHASISWA BERBASIS CASE BASED REASONING (CBR),,,,,248,待核
+249,WOS,Rancang Bangun Aplikasi Konseling Hiv/Aids Berbasis Web Dengan Penalaran Case Based,,,,,249,待核
+250,WOS,Advanced tuberculosis diagnosis system: Integrating case-based reasoning with nearest neighbor algorithm.,,,,,6,旧轮相同题名或DOI
+251,WOS,Case-based reasoning and neural network based expert system for personalization,,,,,214,待核
+252,WOS,Case-based reasoning in attention-deficit hyperactivity disorder: A systematic approach to classification and knowledge-mining in a weak-theory domain,,,,,252,待核
+253,WOS,Ensemble case-based reasoning: Collaboration policies for multiagent cooperative CBR,,,,,253,待核
+254,WOS,Case-based reasoning for nutritional consulting.,,,,,254,待核
+255,WOS,Claims Work as an Element of Contract Management: Standardized Models for the Recovery of Accounts Receivable in Commercial Relationships,,,,,255,待核
+256,WOS,From Oral Hearing to Opinion in The US Supreme Court,,,,,256,待核
+257,WOS,Beyond Empathy: Integrating Diagnostic and Therapeutic Reasoning with Large Language Models for Mental Health Counseling,,,,,257,待核
+258,WOS,"Designing With Clients, Not for Them: Human-Centered Design as a Complement to Clinical Mental Health Counseling",,,,,258,待核
+259,WOS,Mental Health Education Assessment in Agricultural Higher Education: A Gaussian-Structured Neutrosophic-Fuzzy Evidential Multi-Criteria Framework,,,,,259,待核
+260,WOS,Renewing the Teaching of Clinical Reasoning in Psychiatry: An Opportunity for Advancing Mental Health Training and Care,,,,,260,待核
+261,WOS,Real time image processing and smart healthcare using eXplainable artificial intelligence (XAI),,,,,261,待核
+262,WOS,Trustworthiness and Medical Usefulness of Explainability Techniques in ML-Supported Depression Screening Within Primary Care,,,,,262,待核
+263,WOS,Exploring internet of healthcare things for establishing an integrated care link system in the healthcare industry,,,,,19,待核
+264,WOS,A HYBRID SERENDIPITY SOCIAL RECOMMENDER MODEL,,,,,20,待核
+265,WOS,A hybrid serendipity social recommender model / Ahmad Subhi Zolkafly and Rahayu Ahmad,,,,,265,待核
+266,WOS,A Predictive Analysis of Electronic Healthcare Records for Stroke Symptoms,,,,,24,待核
+267,WOS,Assisted Geographic Location Applied to People with Special Needs,,,,,267,待核
+268,WOS,Localização Geográfica Assistida Aplicada a Pessoas com Necessidades Especiais,,,,,268,待核
+269,WOS,Embracing Subjectivity and Competence in Psychotherapy and Counseling: A Perspective Article,,,,,269,待核
+270,WOS,Causal Conceptualization in Counseling and Psychotherapy: An Integrative Perspective,,,,,270,待核
+271,WOS,Case Conceptualization and Application Based on Psychotherapy,,,,,271,待核
+272,WOS,"Editorial: Schema modes, case conceptualization, and psychotherapy process: qualitative explorations of clinical practice",,,,,272,待核
+273,WOS,The Conceptual Mapping Task as a Structured Approach to Psychotherapy Termination: A Case Study,,,,,273,待核
+274,WOS,Psychotherapy and Humanistic Knowledge: Three Clinical Cases,,,,,274,待核
+275,WOS,Utilizing the Transcendental Ontological Pedagogical Paradigm (TOP-P) to Teach Counseling Theories to Novice Clinicians,,,,,275,待核
+276,WOS,FROM CLINICAL ENCOUNTER TO KNOWLEDGE CLAIMS EPISTEMOLOGICAL GUIDELINES FOR CASE STUDIES IN PSYCHOTHERAPY,,,,,276,待核
+277,WOS,Wisdom and psychotherapy: Studying expert therapists' clinical wisdom to explicate common processes,,,,,277,待核
+278,WOS,Understanding experiential awareness in humanistic-phenomenological counseling,,,,,278,待核
+279,WOS,"Counselling and psychotherapy: Hierarchies, epistemicide and bad medicine",,,,,279,待核
+280,WOS,Symptom-based psychotherapy decision-making under the framework of psychiatric medicine: taking cognitive behavioral therapy skills as an example,,,,,280,待核
+281,WOS,精神医学框架下基于症状的心理治疗决策:以认知行为治疗技术为例,,,,,281,待核
+282,WOS,Depression and Psychotherapy: The Importance of a Psychotherapeutic Approach Focused on Logical Reasoning and Functioning,,,,,282,旧轮相同题名或DOI
+283,WOS,Learning Theory Principles for Psychotherapy,,,,,283,待核
+284,WOS,User Interface Design for Counseling Guidance Applications of Vocational High School Through a User-Centered Design Approach,,,,,284,待核
+285,WOS,Argument for psychotherapy,,,,,285,待核
+286,WOS,Thoughts on knowing: Epistemic implications of counseling practice,,,,,286,待核
+287,WOS,Expert reasoning in psychotherapy case formulation,,,,,287,旧轮相同题名或DOI
+288,WOS,Ways of Knowing and Unknowing in Psychotherapy and Clinical Practice,,,,,288,待核
+289,WOS,The Role of Interpretation in Fostering the Psychotherapy Process: Evidence from a Single Case Study,,,,,289,待核
+290,WOS,Applying Counseling Theories During the Clinical Experiences,,,,,290,待核
+291,WOS,"Ancient wisdom, global architecture: Arthashastra, Nitisara, Yajnavalkya Smriti, and Panchatantra as pragmatic frameworks for strategic global partnership, diplomacy, and governance",,,,,291,待核
+292,WOS,Effective Tracking of Depression Status,,,,,292,待核
+293,WOS,Implementation of Case-Based E-Consultation to Handle Student’s Stress Levels,,,,,293,待核
+294,WOS,Adapting Clinical Reasoning in Psychiatry: A Three-tier Framework for Presenting Psychopathology in the Mental Status Examination,,,,,294,待核
+295,WOS,Adopting naturalistic research for clinical reasoning,,,,,295,待核
+296,WOS,The role of clinician emotion in clinical reasoning: Balancing the analytical process,,,,,296,待核
+297,WOS,Understanding therapeutic reasoning: insights from cognitive psychology,,,,,297,待核
+298,WOS,Using an analogical reasoning framework to infer language patterns for negative life events,,,,,298,待核
+299,WOS,Developing a Model for Predicting Success of Machine Learning based Health Consulting,,,,,299,待核
+300,WOS,머신러닝 기반 건강컨설팅 성공여부 예측모형 개발,,,,,300,待核
+301,WOS,ETHICS OF TERMINATION OF PREGNANCY (TOP) IN MYASTHENIA GRAVIS: A CASE REPORT,,,,,301,待核
+302,WOS,CLINICAL REASONING AND CASE FORMULATION IN PSYCHIATRY,,,,,302,待核
+303,WOS,Ethical Aspects of Complementary and Alternative Medicine,,,,,303,待核
+304,WOS,보완대체의학의 윤리적 성찰,,,,,304,待核
+305,WOS,"Me now, me then: Therapists and constructions of their epistemic journey",,,,,305,待核
+306,WOS,Extracting legal propositions from appellate decisions with text discourse analysis methods,,,,,306,待核
+307,WOS,"Device for performing automatic counseling for user, has interaction interface part for receiving user query, and case based reasoning engine for providing reply corresponding to intention for user through interaction interface part",,,,,307,待核
+308,WOS,"Method for indexing nodes in hybrid rules-based and case-based reasoning decision support systems by using e.g. network appliances in hospitals, involves storing qualitative index in data storage",,,,,308,待核
+309,知网-检索增强,面向心理健康的生成式自动问答研究综述,张丽园,2026,,,309,待核
+310,知网-检索增强,披露主题与支持策略引导的生成式心理健康自动问答研究,张丽园,2026,,,310,待核
+311,知网-检索增强,融合微调分类与知识增强的青少年心理辅导模型构建及效果评价,郜逸博,2026,,,311,待核
+312,知网-检索增强,融合情感增强的双通道检索增强生成方法研究,包鑫龙,2026,,,312,待核
+313,知网-检索增强,面向心理咨询的可信情感支持对话关键技术研究,陈可淇,2026,,,313,待核
+314,知网-检索增强,PsyFusion-RAG：多源知识融合的心理对话生成模型,苏若琳,2026,,,314,待核
+315,知网-检索增强,多模态情感支持对话方法研究,楚喻棋,2026,,,315,待核
+316,知网-检索增强,基于检索增强生成的大模型主动式心理咨询对话研究,王瑾然,2026,,,316,待核
+317,知网-检索增强,基于多智能体的情感支持对话框架,曾啸宇,2025,,,317,待核
+318,知网-检索增强,基于心理咨询大模型与相对熵的可控文本生成技术研究,周炎词,2025,,,318,待核
+319,知网-检索增强,面向心理咨询的共情对话生成方法的研究,赵京政,2025,,,319,待核
+320,知网-检索增强,基于知识融合与个性导向的情感支持对话生成研究,张燕,2025,,,320,待核
+321,知网-检索增强,RAG多查询重写生成策略研究与应用,杨俊文,2025,,,321,待核
+322,知网-检索增强,面向认知行为疗法的大语言模型微调和虚拟交互系统构建,沈豪,2025,,,322,待核
+323,知网-检索增强,基于检索的心理咨询对话式问答系统的设计与实现,徐振强,2024,,,323,待核
+324,知网-案例检索,湖南省留守儿童心理辅导案例集,彭凯平,2022,,,324,待核
+325,知网-案例检索,基于CBR的心理咨询决策方法研究,张倩,2017,,,325,旧轮相同题名或DOI
+326,知网-案例检索,基于本体的综合加权案例相似度算法研究,张贤坤,2017,,,326,旧轮相同题名或DOI
+327,知网-案例检索,基于案例推理技术（CBR）的大学生心理危机知识管理系统的构建,程连玲,2008,,,327,旧轮相同题名或DOI

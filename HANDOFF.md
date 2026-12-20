@@ -1,17 +1,18 @@
 # 最近一次交接
 
-2026-12-18 · 选题准备 · main
+2026-12-20 至 21 日凌晨 · main · 选题准备，尚未定题
 
-## 今天完成
+## 公司端从这里接手
 
-- 结合[导师反馈](journal/L002.md)，优先研究心理支持对话中的案例检索。缺少心理专家，暂用下一轮策略预测评估案例检索，尚未定题。
-- 两个工位已配置。[首轮矩阵](literature/searches/Q004.md)保留 38 篇候选，[P001](literature/notes/P001.md)已核对轨迹公式与表 2，未复现原论文。
-- [S001](studies/S001.md) 五组开发集对照中 BM25 的 Macro-F1 为 0.19662，未超过朴素贝叶斯的 0.19958。CPsDD 只核验了模拟开发集，标签体系与 ESConv 不同。
+先运行 `python work.py start` 并核对分支，再读 [STATUS](STATUS.md)、[决策](DECISIONS.md) 和[精读队列](literature/catalog/reading-list.md)。学生已读 P001–P003。P004 专项审读，P005–P008 已重点核读，学生是否读完尚未确认。保持数据集优先，再定研究方法。未收到赶工要求。
 
-## 接续动作
+1. 先按[数据清单](data/catalog.csv)核本机 ESConv 文件版本、指纹和可用划分。[P005](literature/notes/P005.md) 表 2 和附录 C 为 1,053 段、6∶2∶2，[P007](literature/notes/P007.md) 为 1,300 段、8∶1∶1。对照 [P006](literature/notes/P006.md) 的 Dv1、Dv2，明确发言、完整轮次及相邻同策略合并的区别。
+2. 核 [P008](literature/notes/P008.md) 的 CPsDD 推理输入。区分生成语料用的路径与预测时可见历史。先写[数据集对照](literature/synthesis/datasets.md)，暂不跑新实验、不碰留出集。案例相关性仍缺独立判断。
+3. 继续 [Q009](literature/searches/Q009.md) 的 WOS、ACM 导出和徐振强学位论文缺口。后续读 ENPMR-Bench、Co-RAG、PsyFusion-RAG 等，保留不同版本和失败记录。
 
-先读[方向性反例](journal/L005.md)。记录事前方案，统计 ESConv 开发集可计算相关性的前缀比例、反向高分频率和前五名变化，再决定是否继续。保留测试集。之后读 EmoDynamiX、CogRAG。
+## 本轮成果
 
-换机先运行 python work.py start。原始语料、PDF 和运行输出仅在本地，按[材料清单](data/catalog.csv)核对许可与指纹。两库认证和 Zotero 同步仍需在第二台电脑确认，见[获取指南](literature/access.md)。
-
-导师是否接受离线策略预测、是否必须中文、学院成果要求尚待核实。策略匹配无法证明临床效果。
+- [Q005](literature/searches/Q005.md) 至 [Q010](literature/searches/Q010.md) 扩检。按 [L012](journal/L012.md) 的快照，863 条定位记录归为 740 个暂定组，652 组待筛。[总表](literature/catalog/master.csv) 的本机核验列记录家中电脑情况。新增 P005–P008 后共 8 张卡；[综述分类](literature/synthesis/taxonomy.md)已建立。
+- [L006](journal/L006.md) 至 [L010](journal/L010.md) 记录数据结构、窗口、并列与方向检查。[S002](studies/S002.md)、[S003](studies/S003.md) 为开发集探索。保留符号减少双负案例位，但 Macro-F1 差值区间跨零。按 [L011](journal/L011.md) 暂停追加实验。新增数据集工位、轨迹分析及归档工具和测试。
+- 导师要求准备开题报告和文献综述。[书写说明及两份空白模板](writing/templates/书写说明.md)已整理。正式写作前核实适用学院版本与培养类别。
+- 精读默认附中文保版译本，参照 P001，见[长期约定](literature/README.md)。家中有 P001–P003、P005–P008 七份译本，后四份共 59 页，已重排并渲染，正文未逐句校订。原件、译稿、个人样例、数据及运行缓存不随 Git 同步。公司端按 Q 附件清单核对并按[获取说明](literature/access.md)恢复获准原件，不能把本地缺件误记为未做。不要传递认证信息。

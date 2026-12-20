@@ -77,6 +77,13 @@ def build(root):
     return home.render(root, docs, KINDS)
 
 
+# Only the reviewed blank forms may be shared. Check the index, not the working copy.
+BLANK_FORMS = {
+    "writing/templates/开题报告模板.docx": "705d6613b4097cdba45fdadf7c944f2aa066f8a4637263ff6c521437ee05624d",
+    "writing/templates/文献综述模板.docx": "9a56156923c44bf6d5dba135b56cf9f1d5f4fa40fc5cf13732448d7ce96d1b7f",
+}
+
+
 def check_index(root):
     if not (root / ".git").exists():
         print("无 .git，跳过已跟踪文件检查")
@@ -86,6 +93,10 @@ def check_index(root):
     tracked = result.stdout.decode("utf-8").split("\0")
     errors = []
     for name in tracked:
+        if name in BLANK_FORMS:
+            blob = subprocess.run(["git", "show", ":" + name], cwd=root, capture_output=True)
+            if blob.returncode == 0 and hashlib.sha256(blob.stdout).hexdigest() == BLANK_FORMS[name]:
+                continue
         path = Path(name.lower())
         if (name.lower().startswith(tuple(f + "/" for f in (*LOCAL, ".venv", "tmp")))
                 or (name.lower().startswith("data/") and name not in

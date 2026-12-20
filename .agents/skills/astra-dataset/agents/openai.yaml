@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra 数据集调研"
+  short_description: "核验研究数据集的来源许可、字段、评价依据与基线可比性，衔接检索和精读记录"
+  default_prompt: "使用 $astra-dataset 核验候选数据的许可、结构、划分与可评测性。"

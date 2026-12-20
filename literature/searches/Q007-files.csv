@@ -1,0 +1,11 @@
+﻿ID,URL,path,pages,SHA256,P
+smyth-1998,https://www.sciencedirect.com/science/article/pii/S0004370298000599/pdfft?isDTMRedir=true&download=true,,,,
+soboroff-2025,https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=958495,literature/fulltext/soboroff-2025.pdf,18,c5ad9e0d181fc33f98ebc9b2f557c71216bfa5cccd560a61549ebe98a0cd0188,
+shah-2025,https://ebooks.iospress.nl/pdf/doi/10.3233/SHTI250929,,,,
+arxiv-2505.15316,https://arxiv.org/pdf/2505.15316,literature/fulltext/arxiv-2505.15316.pdf,13,3724690940d1725e5f7f54a4582be18818c90810de699932554cac43e20e3fdc,P006
+arxiv-2604.17972,https://arxiv.org/pdf/2604.17972,literature/fulltext/arxiv-2604.17972.pdf,22,d1e9695c4ed5633d347689a454ecce4479e578e13908b96104efc632979983bc,P007
+arxiv-2503.24307,https://arxiv.org/pdf/2503.24307,literature/fulltext/arxiv-2503.24307.pdf,9,4894b3e31fae5cefa68058f7087cea3b4dcc4e5fd6fb04ce9daf524a5b21661c,
+arxiv-2105.04166v3,https://arxiv.org/pdf/2105.04166v3,literature/fulltext/arxiv-2105.04166v3.pdf,10,ee42f808cce9a91200e2c92f64def00f171a618b3c23a17df6301852425b4f68,
+arxiv-2402.12774v2,https://arxiv.org/pdf/2402.12774v2,literature/fulltext/arxiv-2402.12774v2.pdf,15,4dae679d66999c6fb3c77f6d506c67aacc075f37e4821ae848644537a699d49a,
+2024.acl-long.159,https://aclanthology.org/2024.acl-long.159.pdf,literature/fulltext/2024.acl-long.159.pdf,15,9fa576e5aea90897e0a1a764360f906be561af85cd191d4d0de31b7d3091d72b,
+TCD-CS-94-17,https://publications.scss.tcd.ie/tech-reports/reports.94/TCD-CS-94-17.pdf,,,,

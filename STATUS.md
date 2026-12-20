@@ -1,6 +1,14 @@
 # 选题准备
 
-下一步：根据[P001](literature/notes/P001.md)检查 ESConv 轨迹覆盖率和反向高分频率。再读 EmoDynamiX、CogRAG。见[日志](journal/L005.md)。
+学生已读 P001–P003。已完成[首轮跨来源数据筛查](literature/searches/Q005.md)及[结构核查](journal/L006.md)，尚未定题。
+
+下一步：[P005–P008](literature/catalog/reading-list.md) 已重点核读，四份本机中文译稿已参照 P001 重排并逐页渲染，正文待逐句校订。先核 ESConv 版本、对话划分及连续同策略合并规则，再核 CPsDD 的预测输入。并行保留 Q009 的 WOS、ACM 导出与徐振强论文缺口，暂停新实验。
+
+2026-12-21 已建立[统一目录](literature/catalog/master.csv)与[综述索引](literature/synthesis/taxonomy.md)。[Q010](literature/searches/Q010.md) 补检及分级边界见 [L012](journal/L012.md)。
+
+## 开题准备
+
+导师已提出准备开题报告与文献综述。已按样例建立[两份空白模板和书写说明](writing/templates/书写说明.md)。写作前先核对适用培养类别和当前学院版本，另存到 private/ 后填写。
 
 ## 文献工作区验收
 
@@ -27,3 +35,7 @@
 ## 2026-12-18 文献工位
 
 检索调研和精读解析已分别配置。首篇阅读卡已关联 Q004。
+
+## 2026-12-20 全文归档
+
+[Q001](literature/searches/Q001.md) 至 [Q004](literature/searches/Q004.md) 共归档 44 份不同原件。Q004 已覆盖 38 篇。CDST-RAG 待核实全文渠道。两工位按[维护说明](literature/README.md)交接。P001 的 19 页中文译本已归档，学生已读。

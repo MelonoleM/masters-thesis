@@ -1,3 +1,12 @@
 材料编号,版本,来源或授权编号,获取日期,使用范围,本地代号,SHA256,关联研究,备注
 D001,main快照,https://github.com/thu-coai/Emotional-Support-Conversation,2026-12-18,CC BY-NC 4.0 学术研究,ESConv-20261218.json,aa0556c5b330562ba009c1cd5137486bfa2a7255f33225a6524cd58f7efdd9af,S001,CoAI Group 2021 仅本地
 D002,官方dev,https://github.com/FakerBoom/CPsDD,2026-12-18,仅研究,CPsDD-dev-20261218.json,0f210ece70e84b0b637740f2e6c932ede0fa70d6d7053f785cb229f8960a03ba,S001,模拟数据 仅核查开发集
+D003,AnnoMI-full.csv,https://github.com/uccollab/AnnoMI,2026-12-20,数据许可待核 暂限本机结构核查,AnnoMI-full.csv,3b60fec5e9d83cbb18ade0e412fb9afaef3b81724748a5d715f844bdd7432c9f,Q005,多标注行 见L006
+D004,da4ec521,https://github.com/mitmedialab/empathic-stories/tree/da4ec521fa0d59d638107c7310cb04e0a00271d4,2026-12-20,许可待核 仅本机结构核查,empathic-stories.zip,8c96aebf64022c4d74cfc32ab3b6835e58328edf8f9b42dda7e9639cb62d1a9e,Q006,见L008
+D005,da4ec521,https://github.com/mitmedialab/empathic-stories/tree/da4ec521fa0d59d638107c7310cb04e0a00271d4,2026-12-20,许可待核 仅本机结构核查,em-PAIRS-dev.csv,cde63dd467790288cbd26f92a46c685ce4c9fbdfc0218f2d02f58390df2e9c86,Q006,见L008
+D006,da4ec521,https://github.com/mitmedialab/empathic-stories/tree/da4ec521fa0d59d638107c7310cb04e0a00271d4,2026-12-20,许可待核 仅本机结构核查,em-PAIRS-test.csv,4eeed176e62ea9f4794edde55b93f058175585a24c12dafeff4eebae6f76f46d,Q006,见L008
+D007,da4ec521,https://github.com/mitmedialab/empathic-stories/tree/da4ec521fa0d59d638107c7310cb04e0a00271d4,2026-12-20,许可待核 仅本机结构核查,em-PAIRS-train.csv,35348583e17b978b5a8bdc0694c031a892ea7fd88ec74d6c0639733a3419bca6,Q006,见L008
+D008,da4ec521,https://github.com/mitmedialab/empathic-stories/tree/da4ec521fa0d59d638107c7310cb04e0a00271d4,2026-12-20,许可待核 仅本机结构核查,em-STORIES-dev.csv,c0da6bd25094e5a224b109c83a8bf616eb83b7b68fd06d93fd5e873900890262,Q006,见L008
+D009,da4ec521,https://github.com/mitmedialab/empathic-stories/tree/da4ec521fa0d59d638107c7310cb04e0a00271d4,2026-12-20,许可待核 仅本机结构核查,em-STORIES-test.csv,8f51aa0632c22f7704e81c6134e3a7467c2f5615f5b7d20c95a85aacd234df1f,Q006,见L008
+D010,da4ec521,https://github.com/mitmedialab/empathic-stories/tree/da4ec521fa0d59d638107c7310cb04e0a00271d4,2026-12-20,许可待核 仅本机结构核查,em-STORIES-train.csv,eff0e560ce26d61639f26a8239cc4bf42cbf8499504ef183419f11c853a86424,Q006,见L008
+D011,v2.1,https://saifmohammad.com/WebPages/nrc-vad.html,2026-12-20,仅非商业研究教育 禁止再分发,NRC-VAD-Lexicon-v2.1.zip,8bcd04831ffda149f683f8d3091c76a3aee138ee3aa1924b67b50b9416d37df0,S002,Saif M. Mohammad NRC Canada 发表需引用

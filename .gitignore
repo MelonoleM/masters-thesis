@@ -67,3 +67,7 @@ secrets.*
 *.run.xml
 *.synctex.gz
 *.toc
+
+# Only blank writing templates belong in Git. Fill copies under private/.
+!/writing/templates/开题报告模板.docx
+!/writing/templates/文献综述模板.docx
