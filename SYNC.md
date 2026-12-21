@@ -48,3 +48,20 @@ git status -sb
 ## 附件与大文件
 
 按[文献获取方案](literature/access.md)同步允许共享的题录。Word、PPT 等主稿使用获准且有版本历史的存储，关掉一端编辑器并等同步完成再换机。原始数据与实验产物见[材料管理](data/README.md)。切勿把整个 Git 仓库或正在使用的文献数据库文件交给同步盘双向同步。
+
+## 个人附件通道
+
+已授权同一个人 OneDrive 账号交换 [14 份 PDF](literature/catalog/attachments.csv)，限 P001–P003 和 P005–P008 的原件与译稿。Git 仅维护文件名和 SHA256。其余论文、受限材料、个人文件和缓存不传输。
+
+两台电脑各设置一次。先确认本机使用同一获准的个人账号，等待 OneDrive 客户端同步 MastersThesis-PDF 文件夹。在已拉取本版工具的仓库根目录运行以下命令。
+
+```powershell
+python work.py attachments --folder onedrive
+python work.py receive
+python work.py attachments
+```
+
+- 完成本机设置后，`python work.py start` 在 Git 快进后接收缺失附件，`python work.py finish` 在检查通过后将清单所列文件补入通道。Git 仍需独立提交推送。第一次从旧版 start 更新时按上述命令单独接收。
+- `python work.py send` 单独发送，`python work.py receive` 单独接收。通道文件以 SHA256 命名，接收后恢复原文件名。仅缺件时复制，不传播删除。重复执行可补齐中断的传输。检查通过仅表明本机副本一致，换机前确认 OneDrive 已上传完成。
+- 同名不同内容会保留原件并报错。先把本机不同版本另存到 private/，确认保留策略后再移开冲突文件并重试。新增论文或更新译本先核授权，明确更新清单，发送并同步 Git。旧版本不会自动清理。
+- 本机设置只写入 private/attachments-dir.txt。可用 `python work.py attachments --folder off` 停用，保留既有副本。另有获准的挂载目录时可用绝对路径替代 onedrive。不要将仓库本身放进同步目录。

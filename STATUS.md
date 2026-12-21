@@ -39,3 +39,5 @@
 ## 2026-12-20 全文归档
 
 [Q001](literature/searches/Q001.md) 至 [Q004](literature/searches/Q004.md) 共归档 44 份不同原件。Q004 已覆盖 38 篇。CDST-RAG 待核实全文渠道。两工位按[维护说明](literature/README.md)交接。P001 的 19 页中文译本已归档，学生已读。
+
+附件双通道已接入 start 和 finish。家中已核对 14 份文件，公司端首次接收见 [交接](HANDOFF.md)。

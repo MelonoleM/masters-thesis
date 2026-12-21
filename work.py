@@ -103,7 +103,17 @@ def review(root):
         raise ValueError("有工作改动，请先更新 HANDOFF.md，写明结果、待核实处和下一步")
 
 
-def run(action):
+def run(action, setting=None):
+    from tools import attachments
+    if action == "attachments":
+        if setting:
+            attachments.configure(ROOT, setting)
+        else:
+            attachments.transfer(ROOT, "check")
+        return 0
+    if action == "send":
+        attachments.transfer(ROOT, "send")
+        return 0
     if action == "setup":
         if sys.version_info < (3, 11):
             raise ValueError("请先安装 Python 3.11 或更高版本")
@@ -115,7 +125,7 @@ def run(action):
     if reload_needed:
         sync(ROOT, True)
         # Reload code after the fast-forward, even when work.py itself changed.
-        action = "resume"
+        action = "receive"
     if not PY.is_file():
         raise ValueError("请先执行 python work.py setup")
     if reload_needed or Path(sys.prefix).resolve() != (ROOT / ".venv").resolve():
@@ -130,16 +140,23 @@ def run(action):
     if action == "finish":
         review(ROOT)
         sync(ROOT, False)
+        attachments.transfer(ROOT, "send")
         print("收工检查通过。请复核变更，尚未自动提交或推送。")
     else:
+        if action == "receive":
+            attachments.transfer(ROOT, "receive")
         print(research.read(ROOT / "HANDOFF.md"))
     return 0
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="跨设备研究交接")
-    parser.add_argument("action", choices=["setup", "start", "resume", "finish", "doctor"])
+    parser.add_argument("action", choices=["setup", "start", "resume", "finish", "doctor", "receive", "send", "attachments"])
+    parser.add_argument("--folder", help="本机附件目录绝对路径、onedrive 或 off")
     try:
-        sys.exit(run(parser.parse_args().action))
+        args = parser.parse_args()
+        if args.folder and args.action != "attachments":
+            parser.error("--folder 仅用于 attachments")
+        sys.exit(run(args.action, args.folder))
     except (ValueError, OSError, subprocess.CalledProcessError) as exc:
         sys.exit(f"未完成：{exc}")

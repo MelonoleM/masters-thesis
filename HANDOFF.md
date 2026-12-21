@@ -4,6 +4,8 @@
 
 ## 公司端从这里接手
 
+首次拉取新版后，学生已授权同一个人 OneDrive 账号同步 7 对 PDF。确认个人客户端的 MastersThesis-PDF 目录已到位后，由公司端 Astra 按 [SYNC](SYNC.md) 执行 `python work.py attachments --folder onedrive`、`python work.py receive` 和 `python work.py attachments`。核对 14 份文件，缺件先查同步进度，避免重复翻译。家中已配置且本机目录指纹一致。
+
 先运行 `python work.py start` 并核对分支，再读 [STATUS](STATUS.md)、[决策](DECISIONS.md) 和[精读队列](literature/catalog/reading-list.md)。学生已读 P001–P003。P004 专项审读，P005–P008 已重点核读，学生是否读完尚未确认。保持数据集优先，再定研究方法。未收到赶工要求。
 
 1. 先按[数据清单](data/catalog.csv)核本机 ESConv 文件版本、指纹和可用划分。[P005](literature/notes/P005.md) 表 2 和附录 C 为 1,053 段、6∶2∶2，[P007](literature/notes/P007.md) 为 1,300 段、8∶1∶1。对照 [P006](literature/notes/P006.md) 的 Dv1、Dv2，明确发言、完整轮次及相邻同策略合并的区别。
