@@ -1,8 +1,18 @@
 # 最近一次交接
 
-2026-12-20 至 21 日凌晨 · main · 选题准备，尚未定题
+2026-12-23 · main · 选题准备，暂停在 DeepSeek 基线复核，尚未定题
 
-## 公司端从这里接手
+## 换机接续
+
+按 [SYNC](SYNC.md) 运行 python work.py start，核对分支后先读 [STATUS](STATUS.md)、[决策](DECISIONS.md)、[S015](studies/S015.md) 与 [L040](journal/L040.md)。以下为本次有效交接，旧计划仅供追溯。
+
+- 以英文 ESConv 为主、CPsDD 为辅，拟研究案例检索与重排序，用下一条支持策略预测验证。已有标注自动计分，不安排新增人工评价，暂缓大模型评分。详见 [数据集核查](literature/synthesis/datasets.md)、[模型规模调研](literature/searches/Q013.md)。
+- [S014](studies/S014.md) 未替换英文原句，每窗最多四句，100 个开发窗口来自 69 段对话。零样本、固定五例、BM25 五例准确率为 18%、19%、19%。检索增益未得到确认。
+- S015 对相同窗口复测，Flash 数字 19%，Pro 数字 12%，Pro 名称 22%。最后一项为事后探索。预测原标注不能直接衡量支持质量。不将结果解释为大模型能力上限。
+- 下次先离线冻结两种提示、定义独立开发对话与重复运行方案，避免与本次 69 段重叠。未使用测试集。不得把目标回复混入预测。新增语料外发范围另核，先前审批未允许额外发送真实目标回复。
+- 本机账本已结算 1339 次请求，按高峰估算累计 1.633514 元，上限 50 元。账本、脱敏配置、数据、论文全文及密钥均不随 Git 同步。换机不得按新账本从零计费。付费前核对原机账本、费率日期和可用预算。当前无运行中任务。
+
+## 12 月 20 至 21 日历史交接
 
 首次拉取新版后，学生已授权同一个人 OneDrive 账号同步 7 对 PDF。确认个人客户端的 MastersThesis-PDF 目录已到位后，由公司端 Astra 按 [SYNC](SYNC.md) 执行 `python work.py attachments --folder onedrive`、`python work.py receive` 和 `python work.py attachments`。核对 14 份文件，缺件先查同步进度，避免重复翻译。家中已配置且本机目录指纹一致。
 
@@ -12,7 +22,7 @@
 2. 核 [P008](literature/notes/P008.md) 的 CPsDD 推理输入。区分生成语料用的路径与预测时可见历史。先写[数据集对照](literature/synthesis/datasets.md)，暂不跑新实验、不碰留出集。案例相关性仍缺独立判断。
 3. 继续 [Q009](literature/searches/Q009.md) 的 WOS、ACM 导出和徐振强学位论文缺口。后续读 ENPMR-Bench、Co-RAG、PsyFusion-RAG 等，保留不同版本和失败记录。
 
-## 本轮成果
+### 前次成果
 
 - [Q005](literature/searches/Q005.md) 至 [Q010](literature/searches/Q010.md) 扩检。按 [L012](journal/L012.md) 的快照，863 条定位记录归为 740 个暂定组，652 组待筛。[总表](literature/catalog/master.csv) 的本机核验列记录家中电脑情况。新增 P005–P008 后共 8 张卡；[综述分类](literature/synthesis/taxonomy.md)已建立。
 - [L006](journal/L006.md) 至 [L010](journal/L010.md) 记录数据结构、窗口、并列与方向检查。[S002](studies/S002.md)、[S003](studies/S003.md) 为开发集探索。保留符号减少双负案例位，但 Macro-F1 差值区间跨零。按 [L011](journal/L011.md) 暂停追加实验。新增数据集工位、轨迹分析及归档工具和测试。

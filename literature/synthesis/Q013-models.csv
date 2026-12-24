@@ -1,0 +1,20 @@
+﻿ACL,年份,PDF页序,7至8B角色,实验用途,专用模型,3B,7至8B生成,7至8B向量,9至14B,32B,70B,100B以上,闭源系列,URL
+2026.findings-emnlp.346,2026,"4,6,14",主方法,Qwen2.5 3B/7B 训练与7B奖励，Llama 8B 对照，DeepSeek V3 等构造资料，GPT-5-chat 评分,0,1,1,0,0,0,0,1,1,https://aclanthology.org/2026.findings-emnlp.346.pdf
+2026.findings-acl.2127,2026,"7,15",主方法,Qwen2.5 7B 和 GPT-4o 策略规划，模拟评价,0,0,1,0,0,0,0,0,1,https://aclanthology.org/2026.findings-acl.2127.pdf
+2025.sicon-1.9,2025,"5,6,11",主方法,Llama 7/13/70B 对话控制，MPNet 辅助特征,1,0,1,0,1,0,1,0,0,https://aclanthology.org/2025.sicon-1.9.pdf
+2024.acl-long.813,2024,"4,5,7",主方法,Llama2 7B 策略规划，Vicuna 13B 等比较，70B 和 ChatGPT 回复，BERT 分类对照,1,0,1,0,1,0,1,0,1,https://aclanthology.org/2024.acl-long.813.pdf
+2025.nlp4pi-1.24,2025,"3,7",比较,BlenderBot-small 加 STAR 预测，GPT-4o-mini 生成，7B 微调对照，GPT-4.1-mini 评分,1,0,1,0,0,0,0,0,1,https://aclanthology.org/2025.nlp4pi-1.24.pdf
+2026.emnlp-main.1729,2026,"6,7,18",主方法,Llama 8B 与 Qwen3 8B 骨干，BlenderBot 对照，GPT-4.1 辅助构造，DeepSeek V4 Flash 评分,1,0,1,0,0,0,0,1,1,https://aclanthology.org/2026.emnlp-main.1729.pdf
+2025.naacl-long.81,2025,"4,7",比较,RoBERTa 加图模型预测，Llama3 8B 微调对照，70B 和 ChatGPT 提示,1,0,1,0,0,0,1,0,1,https://aclanthology.org/2025.naacl-long.81.pdf
+2026.findings-emnlp.1746,2026,"7,12,13,14",迁移,BlenderBot-small 与序列预测器，Llama 3.1 8B QLoRA 迁移,1,0,1,0,0,0,0,0,0,https://aclanthology.org/2026.findings-emnlp.1746.pdf
+2024.acl-long.723,2024,"4,6,8",主方法,ChatGPT 构造数据，Llama2 7B 生成与消融，BlenderBot 对照,1,0,1,0,0,0,0,0,1,https://aclanthology.org/2024.acl-long.723.pdf
+2025.findings-emnlp.831,2025,"6,7",主方法,7/8/9B 策略优化，Qwen2.5 32B 扩展，GPT 等比较,0,0,1,0,1,1,0,0,1,https://aclanthology.org/2025.findings-emnlp.831.pdf
+2026.emnlp-main.207,2026,"6,7,14",主方法,Qwen 7B 和 Llama 8B 模拟与生成，Scout 和 GPT-4o 比较，DeepSeek 评分,0,0,1,0,0,0,0,1,1,https://aclanthology.org/2026.emnlp-main.207.pdf
+2026.sigdial-1.16,2026,"3,4,5,7",比较,ModernBERT 情感确认时机识别，Llama 8B 与 GPT-4.1 nano 对照,1,0,1,0,0,0,0,0,1,https://aclanthology.org/2026.sigdial-1.16.pdf
+2024.sigdial-1.59,2024,"4,7",比较,GPT-4 合成，RoBERTa 筛选，Llama2 7B 适配器基线,1,0,1,0,0,0,0,0,1,https://aclanthology.org/2024.sigdial-1.59.pdf
+2026.findings-acl.844,2026,"5,6",主方法,Qwen2.5 VL 7B 多模态推理，GPT-4o mini 和 BlenderBot 对照,1,0,1,0,0,0,0,0,1,https://aclanthology.org/2026.findings-acl.844.pdf
+2026.findings-aacl.76,2026,"7,8",未确认,DeepSeek V4 等多方对话测评，GPT-5.4 评分,0,0,0,0,0,0,0,1,1,https://aclanthology.org/2026.findings-aacl.76.pdf
+2026.findings-acl.2080,2026,"5,6",向量,gte Qwen2 7B 与 Qwen3 Embedding 8B 检索，DeepSeek V3 和 GPT-4o 等生成,0,0,0,1,0,0,0,1,1,https://aclanthology.org/2026.findings-acl.2080.pdf
+2025.emnlp-main.232,2025,"4,5,6,7",未确认,RoBERTa 句向量，32B 与 70B 多智能体，GPT-4o 评价,1,0,0,0,0,1,1,0,1,https://aclanthology.org/2025.emnlp-main.232.pdf
+2025.emnlp-main.277,2025,"3,4,5",比较,Llama 8B、Claude、GPT 等画像测量比较,0,0,1,0,0,0,0,0,1,https://aclanthology.org/2025.emnlp-main.277.pdf
+2025.findings-acl.1358,2025,"5,6,7,12",主方法,Llama3.1 8B 生成，BlenderBot 对照，GPT-4 标注和评价,1,0,1,0,0,0,0,0,1,https://aclanthology.org/2025.findings-acl.1358.pdf

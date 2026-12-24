@@ -1,0 +1,16 @@
+ID,URL,path,pages,SHA256,P
+arxiv-2210.12640,https://arxiv.org/pdf/2210.12640,literature/fulltext/arxiv-2210.12640.pdf,13,9317f28abf9633b95b994dd96ccaf85d8ea9f26a70206576d44e9157c4286207,P009
+poke-author,https://tebmer.github.io/assets/publications/2023_poke/paper.pdf,literature/fulltext/poke-author.pdf,12,5be8d3d0c9d0c84287c244c85b79a5381c9167fc1fe6bfb523f21da3daa53493,
+arxiv-2404.02505,https://arxiv.org/pdf/2404.02505,literature/fulltext/arxiv-2404.02505.pdf,11,c5e7035d34ede3fb9f4b72be0d8eaeb551511680959f72f2403c4080a3dad54d,
+arxiv-2604.01671,https://arxiv.org/pdf/2604.01671,literature/fulltext/arxiv-2604.01671.pdf,14,831688943167a4db6a68e224e895b8fbde87d81331e653106a2a6508ab489dd6,P010
+2022.emnlp-main.195,https://aclanthology.org/2022.emnlp-main.195.pdf,literature/fulltext/2022.emnlp-main.195.pdf,13,d1d58736c91472c0666630659aa5613218e579e329645299d97aa7a6cb5e922f,
+2025.naacl-long.81,https://aclanthology.org/2025.naacl-long.81.pdf,literature/fulltext/2025.naacl-long.81.pdf,18,76832c3ffd309170ec0f355a47855df416e58670f680b9d05e9f2ff27ff652d8,P002
+2026.findings-acl.2127,https://aclanthology.org/2026.findings-acl.2127.pdf,literature/fulltext/2026.findings-acl.2127.pdf,19,2ca98af2e2636ac789e8edefa4e086d96781e4544e1f7efaf8ec89aeff657f5f,P001
+arxiv-2505.15316,https://arxiv.org/pdf/2505.15316,literature/fulltext/arxiv-2505.15316.pdf,13,3724690940d1725e5f7f54a4582be18818c90810de699932554cac43e20e3fdc,P006
+arxiv-2604.17972,https://arxiv.org/pdf/2604.17972,literature/fulltext/arxiv-2604.17972.pdf,22,d1e9695c4ed5633d347689a454ecce4479e578e13908b96104efc632979983bc,P007
+aaai-38825,https://doi.org/10.1609/aaai.v40i21.38825,literature/fulltext/aaai-38825.pdf,9,f17abee9967063077a0663dc3bac9cea75a1955a2ce75a56aada27ed1ded35e4,P008
+CDST-RAG,https://doi.org/10.1016/j.eswa.2026.134795,,,,
+sage-131524,https://doi.org/10.1016/j.eswa.2026.131524,,,,
+2023.findings-acl.34,https://aclanthology.org/2023.findings-acl.34.pdf,literature/fulltext/2023.findings-acl.34.pdf,20,536ce122781749dd491023aaf250d79ebb89a4c6c7f0e098e543dc2c2e838441,
+2026.findings-acl.2080,https://aclanthology.org/2026.findings-acl.2080.pdf,literature/fulltext/2026.findings-acl.2080.pdf,24,6b59911970f8a37a9fee900a40a7df073c31e7fdc3c73685fbb3033ba5ddc02e,
+arxiv-2612.11526,https://arxiv.org/pdf/2612.11526,literature/fulltext/arxiv-2612.11526.pdf,9,ca4d2f3ad4b33bd1adcf95ded105251d7b4210e2847935b363826def38d91489,

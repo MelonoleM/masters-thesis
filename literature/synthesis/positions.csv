@@ -1,0 +1,132 @@
+语料,集合,范围,序号,到达数,最多类,次数,占比%,前缀种数,最多前缀次数,最多前缀占比%,最多前缀前六次内,策略频数
+CPsDD,训练,全部,1,54508,引导提问,52052,95.49,6,52052,95.49,引导提问,引导提问=52052 | 安慰鼓励=2417 | 先问候语=34 | 建议方法=3 | 推荐音乐=1 | 其他推荐=1
+CPsDD,训练,全部,2,54508,安慰鼓励,51382,94.27,17,50396,92.46,引导提问 → 安慰鼓励,安慰鼓励=51382 | 引导提问=2974 | 建议方法=123 | 推荐书方=21 | 其他推荐=5 | 推荐音乐=3
+CPsDD,训练,全部,3,54479,安慰鼓励,23061,42.33,62,19792,36.33,引导提问 → 安慰鼓励 → 安慰鼓励,安慰鼓励=23061 | 引导提问=16491 | 建议方法=14335 | 推荐书方=413 | 其他推荐=86 | 推荐音乐=75 | 结尾语言=9 | 推荐电影=6 | 先问候语=3
+CPsDD,训练,全部,4,53531,安慰鼓励,34899,65.19,190,13551,25.31,引导提问 → 安慰鼓励 → 引导提问 → 安慰鼓励,安慰鼓励=34899 | 建议方法=7912 | 引导提问=3872 | 推荐书方=3370 | 推荐音乐=2177 | 其他推荐=891 | 结尾语言=256 | 推荐电影=153 | 先问候语=1
+CPsDD,训练,全部,5,50715,安慰鼓励,17105,33.73,592,5388,10.62,引导提问 → 安慰鼓励 → 安慰鼓励 → 安慰鼓励 → 安慰鼓励,安慰鼓励=17105 | 推荐书方=8229 | 推荐音乐=7643 | 建议方法=7635 | 引导提问=4649 | 其他推荐=2468 | 推荐电影=1881 | 结尾语言=1098 | 先问候语=7
+CPsDD,训练,全部,6,46215,安慰鼓励,11531,24.95,1529,3471,7.51,引导提问 → 安慰鼓励 → 引导提问 → 安慰鼓励 → 引导提问 → 安慰鼓励,安慰鼓励=11531 | 推荐音乐=10027 | 推荐书方=7523 | 推荐电影=6229 | 结尾语言=3641 | 建议方法=3301 | 其他推荐=2636 | 引导提问=1318 | 先问候语=9
+CPsDD,训练,全部,7,39691,推荐电影,8543,21.52,3142,1685,4.25,,推荐电影=8543 | 结尾语言=8431 | 推荐音乐=7261 | 推荐书方=5431 | 安慰鼓励=4394 | 建议方法=2111 | 其他推荐=2106 | 引导提问=1409 | 先问候语=5
+CPsDD,训练,全部,8,29513,结尾语言,10417,35.3,4968,1568,5.31,,结尾语言=10417 | 推荐电影=6417 | 推荐音乐=4509 | 安慰鼓励=2849 | 推荐书方=2772 | 其他推荐=1190 | 建议方法=1015 | 引导提问=342 | 先问候语=2
+CPsDD,训练,全部,9,18231,结尾语言,7584,41.6,5603,705,3.87,,结尾语言=7584 | 推荐电影=4033 | 推荐音乐=2118 | 推荐书方=1737 | 安慰鼓励=1310 | 其他推荐=665 | 建议方法=599 | 引导提问=180 | 先问候语=5
+CPsDD,训练,全部,10,10154,结尾语言,4840,47.67,4621,394,3.88,,结尾语言=4840 | 推荐电影=1974 | 推荐音乐=1137 | 安慰鼓励=788 | 推荐书方=712 | 建议方法=332 | 其他推荐=295 | 引导提问=72 | 先问候语=4
+CPsDD,训练,全部,11,4939,结尾语言,2397,48.53,3018,216,4.37,,结尾语言=2397 | 推荐电影=1044 | 推荐音乐=421 | 推荐书方=356 | 安慰鼓励=354 | 建议方法=172 | 其他推荐=170 | 引导提问=23 | 先问候语=2
+CPsDD,训练,全部,12,2394,结尾语言,1273,53.17,1703,206,8.6,,结尾语言=1273 | 推荐电影=401 | 推荐音乐=195 | 推荐书方=188 | 安慰鼓励=186 | 建议方法=75 | 其他推荐=66 | 引导提问=10
+CPsDD,训练,全部,13,1028,结尾语言,546,53.11,870,25,2.43,,结尾语言=546 | 推荐电影=166 | 推荐音乐=88 | 推荐书方=80 | 安慰鼓励=74 | 建议方法=40 | 其他推荐=30 | 先问候语=3 | 引导提问=1
+CPsDD,训练,全部,14,432,结尾语言,253,58.56,386,24,5.56,,结尾语言=253 | 推荐电影=68 | 推荐音乐=35 | 安慰鼓励=33 | 推荐书方=25 | 其他推荐=8 | 建议方法=8 | 引导提问=2
+CPsDD,训练,全部,15,164,结尾语言,89,54.27,161,2,1.22,,结尾语言=89 | 推荐电影=27 | 推荐书方=16 | 安慰鼓励=16 | 建议方法=6 | 其他推荐=6 | 推荐音乐=3 | 先问候语=1
+CPsDD,训练,全部,16,68,结尾语言,42,61.76,67,2,2.94,,结尾语言=42 | 推荐书方=9 | 安慰鼓励=8 | 推荐音乐=4 | 推荐电影=3 | 其他推荐=1 | 建议方法=1
+CPsDD,训练,全部,17,20,结尾语言,8,40.0,20,1,5.0,,结尾语言=8 | 推荐电影=4 | 推荐书方=3 | 推荐音乐=2 | 安慰鼓励=2 | 建议方法=1
+CPsDD,训练,全部,18,10,结尾语言,4,40.0,10,1,10.0,,结尾语言=4 | 推荐书方=3 | 推荐音乐=2 | 推荐电影=1
+CPsDD,训练,全部,19,6,结尾语言,3,50.0,6,1,16.67,,结尾语言=3 | 推荐电影=2 | 安慰鼓励=1
+CPsDD,训练,全部,20,3,结尾语言,2,66.67,3,1,33.33,,结尾语言=2 | 推荐音乐=1
+CPsDD,训练,全部,21,1,结尾语言,1,100.0,1,1,100.0,,结尾语言=1
+CPsDD,训练,至少六次,1,46215,引导提问,44375,96.02,6,44375,96.02,引导提问,引导提问=44375 | 安慰鼓励=1805 | 先问候语=31 | 建议方法=2 | 推荐音乐=1 | 其他推荐=1
+CPsDD,训练,至少六次,2,46215,安慰鼓励,43519,94.17,16,42874,92.77,引导提问 → 安慰鼓励,安慰鼓励=43519 | 引导提问=2577 | 建议方法=95 | 推荐书方=17 | 其他推荐=4 | 推荐音乐=3
+CPsDD,训练,至少六次,3,46215,安慰鼓励,17670,38.23,52,15009,32.48,引导提问 → 安慰鼓励 → 安慰鼓励,安慰鼓励=17670 | 引导提问=15012 | 建议方法=13115 | 推荐书方=321 | 其他推荐=65 | 推荐音乐=29 | 先问候语=2 | 推荐电影=1
+CPsDD,训练,至少六次,4,46215,安慰鼓励,29923,64.75,153,12429,26.89,引导提问 → 安慰鼓励 → 引导提问 → 安慰鼓励,安慰鼓励=29923 | 建议方法=7159 | 引导提问=3646 | 推荐书方=2905 | 推荐音乐=1778 | 其他推荐=774 | 推荐电影=26 | 结尾语言=4
+CPsDD,训练,至少六次,5,46215,安慰鼓励,15015,32.49,513,4319,9.35,引导提问 → 安慰鼓励 → 安慰鼓励 → 安慰鼓励 → 安慰鼓励,安慰鼓励=15015 | 推荐书方=7793 | 推荐音乐=7496 | 建议方法=7194 | 引导提问=4631 | 其他推荐=2293 | 推荐电影=1756 | 结尾语言=35 | 先问候语=2
+CPsDD,训练,至少六次,6,46215,安慰鼓励,11531,24.95,1529,3471,7.51,引导提问 → 安慰鼓励 → 引导提问 → 安慰鼓励 → 引导提问 → 安慰鼓励,安慰鼓励=11531 | 推荐音乐=10027 | 推荐书方=7523 | 推荐电影=6229 | 结尾语言=3641 | 建议方法=3301 | 其他推荐=2636 | 引导提问=1318 | 先问候语=9
+CPsDD,开发,全部,1,6813,引导提问,6499,95.39,3,6499,95.39,引导提问,引导提问=6499 | 安慰鼓励=313 | 先问候语=1
+CPsDD,开发,全部,2,6813,安慰鼓励,6407,94.04,9,6272,92.06,引导提问 → 安慰鼓励,安慰鼓励=6407 | 引导提问=390 | 建议方法=11 | 推荐书方=5
+CPsDD,开发,全部,3,6805,安慰鼓励,2873,42.22,29,2431,35.72,引导提问 → 安慰鼓励 → 安慰鼓励,安慰鼓励=2873 | 引导提问=2054 | 建议方法=1794 | 推荐书方=59 | 其他推荐=12 | 推荐音乐=9 | 结尾语言=4
+CPsDD,开发,全部,4,6679,安慰鼓励,4337,64.93,91,1697,25.41,引导提问 → 安慰鼓励 → 引导提问 → 安慰鼓励,安慰鼓励=4337 | 建议方法=976 | 引导提问=509 | 推荐书方=415 | 推荐音乐=268 | 其他推荐=106 | 结尾语言=45 | 推荐电影=21 | 先问候语=2
+CPsDD,开发,全部,5,6342,安慰鼓励,2145,33.82,275,656,10.34,引导提问 → 安慰鼓励 → 安慰鼓励 → 安慰鼓励 → 安慰鼓励,安慰鼓励=2145 | 推荐音乐=1012 | 推荐书方=1005 | 建议方法=962 | 引导提问=553 | 其他推荐=286 | 推荐电影=240 | 结尾语言=138 | 先问候语=1
+CPsDD,开发,全部,6,5791,安慰鼓励,1398,24.14,624,419,7.24,引导提问 → 安慰鼓励 → 引导提问 → 安慰鼓励 → 引导提问 → 安慰鼓励,安慰鼓励=1398 | 推荐音乐=1254 | 推荐书方=978 | 推荐电影=780 | 结尾语言=453 | 建议方法=426 | 其他推荐=348 | 引导提问=153 | 先问候语=1
+CPsDD,开发,全部,7,4975,推荐电影,1072,21.55,1074,229,4.6,,推荐电影=1072 | 结尾语言=1071 | 推荐音乐=901 | 推荐书方=682 | 安慰鼓励=547 | 其他推荐=277 | 建议方法=263 | 引导提问=162
+CPsDD,开发,全部,8,3709,结尾语言,1298,35.0,1318,187,5.04,,结尾语言=1298 | 推荐电影=779 | 推荐音乐=602 | 推荐书方=349 | 安慰鼓励=348 | 其他推荐=152 | 建议方法=142 | 引导提问=37 | 先问候语=2
+CPsDD,开发,全部,9,2293,结尾语言,925,40.34,1182,86,3.75,,结尾语言=925 | 推荐电影=563 | 推荐音乐=264 | 推荐书方=183 | 安慰鼓励=172 | 其他推荐=89 | 建议方法=70 | 引导提问=27
+CPsDD,开发,全部,10,1272,结尾语言,646,50.79,810,52,4.09,,结尾语言=646 | 推荐电影=233 | 推荐音乐=134 | 安慰鼓励=93 | 推荐书方=85 | 其他推荐=38 | 建议方法=36 | 引导提问=7
+CPsDD,开发,全部,11,603,结尾语言,284,47.1,477,23,3.81,,结尾语言=284 | 推荐电影=127 | 安慰鼓励=56 | 推荐音乐=56 | 推荐书方=36 | 建议方法=20 | 其他推荐=18 | 引导提问=5 | 先问候语=1
+CPsDD,开发,全部,12,287,结尾语言,159,55.4,242,23,8.01,,结尾语言=159 | 推荐电影=47 | 安慰鼓励=31 | 推荐书方=20 | 推荐音乐=19 | 其他推荐=6 | 建议方法=4 | 引导提问=1
+CPsDD,开发,全部,13,114,结尾语言,57,50.0,108,3,2.63,,结尾语言=57 | 推荐电影=22 | 安慰鼓励=12 | 其他推荐=8 | 推荐书方=7 | 推荐音乐=5 | 建议方法=3
+CPsDD,开发,全部,14,46,结尾语言,26,56.52,46,1,2.17,,结尾语言=26 | 推荐电影=6 | 安慰鼓励=4 | 其他推荐=3 | 推荐音乐=3 | 推荐书方=3 | 建议方法=1
+CPsDD,开发,全部,15,16,结尾语言,8,50.0,16,1,6.25,,结尾语言=8 | 推荐电影=4 | 推荐音乐=2 | 建议方法=1 | 推荐书方=1
+CPsDD,开发,全部,16,8,结尾语言,5,62.5,8,1,12.5,,结尾语言=5 | 推荐电影=2 | 推荐书方=1
+CPsDD,开发,全部,17,2,结尾语言,2,100.0,2,1,50.0,,结尾语言=2
+CPsDD,开发,至少六次,1,5791,引导提问,5564,96.08,3,5564,96.08,引导提问,引导提问=5564 | 安慰鼓励=226 | 先问候语=1
+CPsDD,开发,至少六次,2,5791,安慰鼓励,5437,93.89,9,5359,92.54,引导提问 → 安慰鼓励,安慰鼓励=5437 | 引导提问=341 | 建议方法=8 | 推荐书方=5
+CPsDD,开发,至少六次,3,5791,安慰鼓励,2218,38.3,23,1857,32.07,引导提问 → 安慰鼓励 → 安慰鼓励,安慰鼓励=2218 | 引导提问=1869 | 建议方法=1653 | 推荐书方=39 | 其他推荐=7 | 推荐音乐=5
+CPsDD,开发,至少六次,4,5791,安慰鼓励,3721,64.25,76,1554,26.83,引导提问 → 安慰鼓励 → 引导提问 → 安慰鼓励,安慰鼓励=3721 | 建议方法=901 | 引导提问=483 | 推荐书方=362 | 推荐音乐=228 | 其他推荐=94 | 推荐电影=1 | 结尾语言=1
+CPsDD,开发,至少六次,5,5791,安慰鼓励,1895,32.72,231,527,9.1,引导提问 → 安慰鼓励 → 安慰鼓励 → 安慰鼓励 → 安慰鼓励,安慰鼓励=1895 | 推荐音乐=993 | 推荐书方=954 | 建议方法=903 | 引导提问=550 | 其他推荐=266 | 推荐电影=223 | 结尾语言=6 | 先问候语=1
+CPsDD,开发,至少六次,6,5791,安慰鼓励,1398,24.14,624,419,7.24,引导提问 → 安慰鼓励 → 引导提问 → 安慰鼓励 → 引导提问 → 安慰鼓励,安慰鼓励=1398 | 推荐音乐=1254 | 推荐书方=978 | 推荐电影=780 | 结尾语言=453 | 建议方法=426 | 其他推荐=348 | 引导提问=153 | 先问候语=1
+ESConv,训练,全部,1,1040,Question,605,58.17,8,605,58.17,Question,Question=605 | Others=157 | Restatement or Paraphrasing=121 | Affirmation and Reassurance=80 | Reflection of feelings=39 | Self-disclosure=18 | Information=11 | Providing Suggestions=9
+ESConv,训练,全部,2,1040,Question,346,33.27,56,193,18.56,Question → Question,Question=346 | Restatement or Paraphrasing=204 | Affirmation and Reassurance=161 | Reflection of feelings=106 | Self-disclosure=87 | Others=73 | Providing Suggestions=32 | Information=31
+ESConv,训练,全部,3,1040,Affirmation and Reassurance,230,22.12,228,53,5.1,Question → Question → Affirmation and Reassurance,Affirmation and Reassurance=230 | Question=189 | Restatement or Paraphrasing=142 | Reflection of feelings=137 | Self-disclosure=126 | Providing Suggestions=114 | Others=62 | Information=40
+ESConv,训练,全部,4,1039,Affirmation and Reassurance,217,20.89,566,14,1.35,Question → Question → Affirmation and Reassurance → Affirmation and Reassurance,Affirmation and Reassurance=217 | Providing Suggestions=193 | Question=146 | Reflection of feelings=146 | Self-disclosure=128 | Restatement or Paraphrasing=78 | Information=66 | Others=65
+ESConv,训练,全部,5,1035,Providing Suggestions,242,23.38,880,7,0.68,Question → Restatement or Paraphrasing → Others → Affirmation and Reassurance → Reflection of feelings,Providing Suggestions=242 | Affirmation and Reassurance=187 | Self-disclosure=135 | Question=134 | Reflection of feelings=120 | Information=83 | Others=83 | Restatement or Paraphrasing=51
+ESConv,训练,全部,6,1033,Providing Suggestions,249,24.1,990,6,0.58,Question → Restatement or Paraphrasing → Others → Affirmation and Reassurance → Reflection of feelings → Self-disclosure,Providing Suggestions=249 | Affirmation and Reassurance=161 | Self-disclosure=137 | Question=128 | Others=120 | Reflection of feelings=104 | Information=97 | Restatement or Paraphrasing=37
+ESConv,训练,全部,7,1015,Providing Suggestions,260,25.62,1000,4,0.39,,Providing Suggestions=260 | Affirmation and Reassurance=170 | Others=130 | Self-disclosure=118 | Question=111 | Information=108 | Reflection of feelings=88 | Restatement or Paraphrasing=30
+ESConv,训练,全部,8,996,Providing Suggestions,238,23.9,988,4,0.4,,Providing Suggestions=238 | Others=198 | Affirmation and Reassurance=158 | Self-disclosure=104 | Information=101 | Question=93 | Reflection of feelings=70 | Restatement or Paraphrasing=34
+ESConv,训练,全部,9,902,Others,227,25.17,895,4,0.44,,Others=227 | Providing Suggestions=182 | Affirmation and Reassurance=146 | Question=97 | Self-disclosure=87 | Information=78 | Reflection of feelings=65 | Restatement or Paraphrasing=20
+ESConv,训练,全部,10,756,Others,266,35.19,753,3,0.4,,Others=266 | Affirmation and Reassurance=128 | Providing Suggestions=117 | Information=63 | Question=59 | Self-disclosure=57 | Reflection of feelings=49 | Restatement or Paraphrasing=17
+ESConv,训练,全部,11,527,Others,213,40.42,524,3,0.57,,Others=213 | Affirmation and Reassurance=86 | Providing Suggestions=62 | Question=46 | Information=42 | Self-disclosure=36 | Reflection of feelings=31 | Restatement or Paraphrasing=11
+ESConv,训练,全部,12,357,Others,140,39.22,357,1,0.28,,Others=140 | Affirmation and Reassurance=64 | Providing Suggestions=50 | Information=27 | Self-disclosure=22 | Reflection of feelings=22 | Question=19 | Restatement or Paraphrasing=13
+ESConv,训练,全部,13,244,Others,96,39.34,244,1,0.41,,Others=96 | Providing Suggestions=37 | Affirmation and Reassurance=37 | Information=22 | Question=19 | Self-disclosure=17 | Reflection of feelings=12 | Restatement or Paraphrasing=4
+ESConv,训练,全部,14,169,Others,68,40.24,169,1,0.59,,Others=68 | Providing Suggestions=30 | Affirmation and Reassurance=22 | Question=14 | Information=12 | Self-disclosure=10 | Restatement or Paraphrasing=7 | Reflection of feelings=6
+ESConv,训练,全部,15,125,Others,43,34.4,125,1,0.8,,Others=43 | Affirmation and Reassurance=20 | Providing Suggestions=20 | Information=13 | Self-disclosure=10 | Reflection of feelings=10 | Question=9
+ESConv,训练,全部,16,95,Others,40,42.11,95,1,1.05,,Others=40 | Affirmation and Reassurance=14 | Information=13 | Providing Suggestions=12 | Question=6 | Reflection of feelings=5 | Self-disclosure=5
+ESConv,训练,全部,17,73,Others,35,47.95,73,1,1.37,,Others=35 | Providing Suggestions=10 | Self-disclosure=7 | Affirmation and Reassurance=7 | Question=6 | Information=3 | Restatement or Paraphrasing=3 | Reflection of feelings=2
+ESConv,训练,全部,18,49,Others,20,40.82,49,1,2.04,,Others=20 | Affirmation and Reassurance=8 | Providing Suggestions=7 | Information=4 | Self-disclosure=3 | Question=3 | Reflection of feelings=3 | Restatement or Paraphrasing=1
+ESConv,训练,全部,19,35,Others,8,22.86,35,1,2.86,,Others=8 | Affirmation and Reassurance=8 | Providing Suggestions=5 | Information=4 | Self-disclosure=4 | Question=3 | Reflection of feelings=2 | Restatement or Paraphrasing=1
+ESConv,训练,全部,20,28,Others,11,39.29,28,1,3.57,,Others=11 | Affirmation and Reassurance=10 | Providing Suggestions=2 | Information=2 | Reflection of feelings=2 | Question=1
+ESConv,训练,全部,21,18,Affirmation and Reassurance,7,38.89,18,1,5.56,,Affirmation and Reassurance=7 | Others=4 | Question=2 | Restatement or Paraphrasing=1 | Reflection of feelings=1 | Information=1 | Self-disclosure=1 | Providing Suggestions=1
+ESConv,训练,全部,22,15,Question,5,33.33,15,1,6.67,,Question=5 | Providing Suggestions=3 | Affirmation and Reassurance=2 | Self-disclosure=1 | Reflection of feelings=1 | Others=1 | Information=1 | Restatement or Paraphrasing=1
+ESConv,训练,全部,23,12,Question,3,25.0,12,1,8.33,,Question=3 | Others=3 | Information=2 | Affirmation and Reassurance=2 | Providing Suggestions=1 | Reflection of feelings=1
+ESConv,训练,全部,24,10,Others,4,40.0,10,1,10.0,,Others=4 | Question=2 | Providing Suggestions=1 | Reflection of feelings=1 | Affirmation and Reassurance=1 | Information=1
+ESConv,训练,全部,25,8,Information,2,25.0,8,1,12.5,,Information=2 | Question=1 | Self-disclosure=1 | Others=1 | Affirmation and Reassurance=1 | Providing Suggestions=1 | Reflection of feelings=1
+ESConv,训练,全部,26,6,Others,3,50.0,6,1,16.67,,Others=3 | Affirmation and Reassurance=1 | Self-disclosure=1 | Providing Suggestions=1
+ESConv,训练,全部,27,5,Providing Suggestions,3,60.0,5,1,20.0,,Providing Suggestions=3 | Affirmation and Reassurance=1 | Question=1
+ESConv,训练,全部,28,5,Providing Suggestions,2,40.0,5,1,20.0,,Providing Suggestions=2 | Reflection of feelings=1 | Others=1 | Information=1
+ESConv,训练,全部,29,5,Affirmation and Reassurance,2,40.0,5,1,20.0,,Affirmation and Reassurance=2 | Information=1 | Others=1 | Question=1
+ESConv,训练,全部,30,4,Affirmation and Reassurance,2,50.0,4,1,25.0,,Affirmation and Reassurance=2 | Question=1 | Providing Suggestions=1
+ESConv,训练,全部,31,4,Affirmation and Reassurance,2,50.0,4,1,25.0,,Affirmation and Reassurance=2 | Providing Suggestions=1 | Others=1
+ESConv,训练,全部,32,3,Question,2,66.67,3,1,33.33,,Question=2 | Information=1
+ESConv,训练,全部,33,3,Affirmation and Reassurance,3,100.0,3,1,33.33,,Affirmation and Reassurance=3
+ESConv,训练,全部,34,3,Providing Suggestions,1,33.33,3,1,33.33,,Providing Suggestions=1 | Self-disclosure=1 | Affirmation and Reassurance=1
+ESConv,训练,全部,35,3,Others,1,33.33,3,1,33.33,,Others=1 | Question=1 | Restatement or Paraphrasing=1
+ESConv,训练,全部,36,3,Self-disclosure,1,33.33,3,1,33.33,,Self-disclosure=1 | Question=1 | Others=1
+ESConv,训练,全部,37,2,Others,1,50.0,2,1,50.0,,Others=1 | Providing Suggestions=1
+ESConv,训练,全部,38,2,Others,1,50.0,2,1,50.0,,Others=1 | Restatement or Paraphrasing=1
+ESConv,训练,全部,39,1,Affirmation and Reassurance,1,100.0,1,1,100.0,,Affirmation and Reassurance=1
+ESConv,训练,全部,40,1,Affirmation and Reassurance,1,100.0,1,1,100.0,,Affirmation and Reassurance=1
+ESConv,训练,全部,41,1,Affirmation and Reassurance,1,100.0,1,1,100.0,,Affirmation and Reassurance=1
+ESConv,训练,全部,42,1,Affirmation and Reassurance,1,100.0,1,1,100.0,,Affirmation and Reassurance=1
+ESConv,训练,全部,43,1,Affirmation and Reassurance,1,100.0,1,1,100.0,,Affirmation and Reassurance=1
+ESConv,训练,至少六次,1,1033,Question,601,58.18,8,601,58.18,Question,Question=601 | Others=155 | Restatement or Paraphrasing=121 | Affirmation and Reassurance=79 | Reflection of feelings=39 | Self-disclosure=18 | Information=11 | Providing Suggestions=9
+ESConv,训练,至少六次,2,1033,Question,344,33.3,56,192,18.59,Question → Question,Question=344 | Restatement or Paraphrasing=203 | Affirmation and Reassurance=160 | Reflection of feelings=105 | Self-disclosure=86 | Others=73 | Information=31 | Providing Suggestions=31
+ESConv,训练,至少六次,3,1033,Affirmation and Reassurance,228,22.07,227,52,5.03,Question → Restatement or Paraphrasing → Affirmation and Reassurance,Affirmation and Reassurance=228 | Question=188 | Restatement or Paraphrasing=142 | Reflection of feelings=136 | Self-disclosure=125 | Providing Suggestions=114 | Others=61 | Information=39
+ESConv,训练,至少六次,4,1033,Affirmation and Reassurance,215,20.81,562,14,1.36,Question → Question → Affirmation and Reassurance → Affirmation and Reassurance,Affirmation and Reassurance=215 | Providing Suggestions=192 | Reflection of feelings=146 | Question=145 | Self-disclosure=128 | Restatement or Paraphrasing=78 | Information=65 | Others=64
+ESConv,训练,至少六次,5,1033,Providing Suggestions,241,23.33,878,7,0.68,Question → Restatement or Paraphrasing → Others → Affirmation and Reassurance → Reflection of feelings,Providing Suggestions=241 | Affirmation and Reassurance=187 | Self-disclosure=135 | Question=134 | Reflection of feelings=119 | Information=83 | Others=83 | Restatement or Paraphrasing=51
+ESConv,训练,至少六次,6,1033,Providing Suggestions,249,24.1,990,6,0.58,Question → Restatement or Paraphrasing → Others → Affirmation and Reassurance → Reflection of feelings → Self-disclosure,Providing Suggestions=249 | Affirmation and Reassurance=161 | Self-disclosure=137 | Question=128 | Others=120 | Reflection of feelings=104 | Information=97 | Restatement or Paraphrasing=37
+ESConv,开发,全部,1,130,Question,82,63.08,6,82,63.08,Question,Question=82 | Others=21 | Restatement or Paraphrasing=16 | Affirmation and Reassurance=5 | Reflection of feelings=3 | Self-disclosure=3
+ESConv,开发,全部,2,130,Question,51,39.23,27,31,23.85,Question → Question,Question=51 | Restatement or Paraphrasing=19 | Affirmation and Reassurance=18 | Reflection of feelings=13 | Others=11 | Self-disclosure=10 | Providing Suggestions=5 | Information=3
+ESConv,开发,全部,3,130,Affirmation and Reassurance,26,20.0,69,7,5.38,Question → Question → Restatement or Paraphrasing,Affirmation and Reassurance=26 | Restatement or Paraphrasing=21 | Question=19 | Reflection of feelings=17 | Providing Suggestions=16 | Self-disclosure=16 | Others=11 | Information=4
+ESConv,开发,全部,4,130,Question,27,20.77,109,4,3.08,Question → Restatement or Paraphrasing → Affirmation and Reassurance → Self-disclosure,Question=27 | Affirmation and Reassurance=22 | Self-disclosure=21 | Providing Suggestions=17 | Reflection of feelings=16 | Others=12 | Restatement or Paraphrasing=8 | Information=7
+ESConv,开发,全部,5,130,Providing Suggestions,32,24.62,126,2,1.54,Question → Question → Others → Affirmation and Reassurance → Others,Providing Suggestions=32 | Affirmation and Reassurance=26 | Self-disclosure=19 | Others=14 | Information=14 | Reflection of feelings=11 | Question=10 | Restatement or Paraphrasing=4
+ESConv,开发,全部,6,130,Providing Suggestions,32,24.62,129,2,1.54,Affirmation and Reassurance → Providing Suggestions → Providing Suggestions → Providing Suggestions → Affirmation and Reassurance → Affirmation and Reassurance,Providing Suggestions=32 | Affirmation and Reassurance=25 | Question=17 | Self-disclosure=14 | Information=14 | Reflection of feelings=12 | Others=11 | Restatement or Paraphrasing=5
+ESConv,开发,全部,7,129,Providing Suggestions,31,24.03,129,1,0.78,,Providing Suggestions=31 | Affirmation and Reassurance=30 | Self-disclosure=21 | Others=16 | Question=13 | Information=10 | Reflection of feelings=8
+ESConv,开发,全部,8,124,Providing Suggestions,33,26.61,124,1,0.81,,Providing Suggestions=33 | Affirmation and Reassurance=33 | Others=17 | Self-disclosure=14 | Information=10 | Question=10 | Reflection of feelings=7
+ESConv,开发,全部,9,117,Others,38,32.48,117,1,0.85,,Others=38 | Affirmation and Reassurance=28 | Providing Suggestions=17 | Question=13 | Self-disclosure=7 | Information=6 | Reflection of feelings=5 | Restatement or Paraphrasing=3
+ESConv,开发,全部,10,94,Others,29,30.85,94,1,1.06,,Others=29 | Affirmation and Reassurance=18 | Providing Suggestions=17 | Self-disclosure=10 | Reflection of feelings=8 | Question=6 | Information=4 | Restatement or Paraphrasing=2
+ESConv,开发,全部,11,66,Others,19,28.79,66,1,1.52,,Others=19 | Affirmation and Reassurance=17 | Providing Suggestions=12 | Question=7 | Information=5 | Self-disclosure=5 | Restatement or Paraphrasing=1
+ESConv,开发,全部,12,47,Others,17,36.17,47,1,2.13,,Others=17 | Providing Suggestions=13 | Self-disclosure=5 | Affirmation and Reassurance=4 | Question=3 | Information=2 | Restatement or Paraphrasing=2 | Reflection of feelings=1
+ESConv,开发,全部,13,31,Others,11,35.48,31,1,3.23,,Others=11 | Affirmation and Reassurance=5 | Information=4 | Self-disclosure=4 | Providing Suggestions=3 | Question=2 | Reflection of feelings=1 | Restatement or Paraphrasing=1
+ESConv,开发,全部,14,25,Others,10,40.0,25,1,4.0,,Others=10 | Affirmation and Reassurance=6 | Providing Suggestions=4 | Question=3 | Self-disclosure=1 | Restatement or Paraphrasing=1
+ESConv,开发,全部,15,21,Others,6,28.57,21,1,4.76,,Others=6 | Affirmation and Reassurance=5 | Providing Suggestions=4 | Information=2 | Question=2 | Self-disclosure=1 | Restatement or Paraphrasing=1
+ESConv,开发,全部,16,17,Others,7,41.18,17,1,5.88,,Others=7 | Question=5 | Providing Suggestions=4 | Reflection of feelings=1
+ESConv,开发,全部,17,8,Information,2,25.0,8,1,12.5,,Information=2 | Providing Suggestions=2 | Question=1 | Others=1 | Restatement or Paraphrasing=1 | Reflection of feelings=1
+ESConv,开发,全部,18,7,Providing Suggestions,2,28.57,7,1,14.29,,Providing Suggestions=2 | Restatement or Paraphrasing=2 | Others=2 | Affirmation and Reassurance=1
+ESConv,开发,全部,19,5,Others,2,40.0,5,1,20.0,,Others=2 | Affirmation and Reassurance=2 | Reflection of feelings=1
+ESConv,开发,全部,20,4,Others,2,50.0,4,1,25.0,,Others=2 | Information=1 | Providing Suggestions=1
+ESConv,开发,全部,21,2,Others,2,100.0,2,1,50.0,,Others=2
+ESConv,开发,全部,22,1,Question,1,100.0,1,1,100.0,,Question=1
+ESConv,开发,全部,23,1,Self-disclosure,1,100.0,1,1,100.0,,Self-disclosure=1
+ESConv,开发,全部,24,1,Providing Suggestions,1,100.0,1,1,100.0,,Providing Suggestions=1
+ESConv,开发,全部,25,1,Others,1,100.0,1,1,100.0,,Others=1
+ESConv,开发,全部,26,1,Others,1,100.0,1,1,100.0,,Others=1
+ESConv,开发,至少六次,1,130,Question,82,63.08,6,82,63.08,Question,Question=82 | Others=21 | Restatement or Paraphrasing=16 | Affirmation and Reassurance=5 | Reflection of feelings=3 | Self-disclosure=3
+ESConv,开发,至少六次,2,130,Question,51,39.23,27,31,23.85,Question → Question,Question=51 | Restatement or Paraphrasing=19 | Affirmation and Reassurance=18 | Reflection of feelings=13 | Others=11 | Self-disclosure=10 | Providing Suggestions=5 | Information=3
+ESConv,开发,至少六次,3,130,Affirmation and Reassurance,26,20.0,69,7,5.38,Question → Question → Restatement or Paraphrasing,Affirmation and Reassurance=26 | Restatement or Paraphrasing=21 | Question=19 | Reflection of feelings=17 | Providing Suggestions=16 | Self-disclosure=16 | Others=11 | Information=4
+ESConv,开发,至少六次,4,130,Question,27,20.77,109,4,3.08,Question → Restatement or Paraphrasing → Affirmation and Reassurance → Self-disclosure,Question=27 | Affirmation and Reassurance=22 | Self-disclosure=21 | Providing Suggestions=17 | Reflection of feelings=16 | Others=12 | Restatement or Paraphrasing=8 | Information=7
+ESConv,开发,至少六次,5,130,Providing Suggestions,32,24.62,126,2,1.54,Question → Question → Others → Affirmation and Reassurance → Others,Providing Suggestions=32 | Affirmation and Reassurance=26 | Self-disclosure=19 | Others=14 | Information=14 | Reflection of feelings=11 | Question=10 | Restatement or Paraphrasing=4
+ESConv,开发,至少六次,6,130,Providing Suggestions,32,24.62,129,2,1.54,Affirmation and Reassurance → Providing Suggestions → Providing Suggestions → Providing Suggestions → Affirmation and Reassurance → Affirmation and Reassurance,Providing Suggestions=32 | Affirmation and Reassurance=25 | Question=17 | Self-disclosure=14 | Information=14 | Reflection of feelings=12 | Others=11 | Restatement or Paraphrasing=5
