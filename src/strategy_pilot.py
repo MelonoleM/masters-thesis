@@ -79,14 +79,15 @@ class Examples:
             for w, f in Counter(doc).items():
                 self.index[w].append((i, 2.2*f/(f+1.2*(.25+.75*len(doc)/avg))))
 
-    def groups(self, query):
+    def groups(self, query, *, excluded=()):
         scores = [0.0]*len(self.train)
         for w in dict.fromkeys(words(query)):
             posts = self.index.get(w, ())
             idf = math.log((len(scores)+1)/(len(posts)+.5))
             for i, f in posts:
                 scores[i] += idf*f
-        top = heapq.nlargest(5, range(len(scores)), key=scores.__getitem__)
+        candidates = (i for i in range(len(scores)) if i not in excluded)
+        top = heapq.nlargest(5, candidates, key=scores.__getitem__)
         return {"E3": [], "E4": self.fixed, "E5": [self.train[i] for i in top]}
 
 

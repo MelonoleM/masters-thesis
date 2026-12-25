@@ -22,6 +22,7 @@ class SyntheticTest(unittest.TestCase):
                 q.append(p["query"])
             self.assertTrue(all(x == q[0] for x in q))
 
+    @patch("src.deepseek_smoke.CAP", 50_000_000)
     def test_pro_cap(self):
         with closing(sqlite3.connect(":memory:")) as db:
             sc.reserve(db, "old")

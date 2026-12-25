@@ -63,6 +63,7 @@ class Pilot(unittest.TestCase):
         self.assertEqual(send.call_count, 3)
 
     @patch("src.deepseek_smoke.send")
+    @patch("src.deepseek_smoke.CAP", 50_000_000)
     def test_cap(self, send):
         smoke.reserve(self.db, "earlier")
         self.db.execute("UPDATE charges SET status='ok',micro=?",

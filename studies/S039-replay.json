@@ -1,0 +1,50 @@
+{
+  "dev": {
+    "question": {
+      "net": -6,
+      "rare": 0,
+      "gain": 2,
+      "loss": 8
+    },
+    "rest": {
+      "net": -5,
+      "rare": 4,
+      "gain": 6,
+      "loss": 11
+    },
+    "retrieval_gains_reversed": 13,
+    "rare_retrieval_losses_recovered": 2,
+    "question_loss_docs": 8
+  },
+  "train": {
+    "question": {
+      "net": 9,
+      "rare": 15,
+      "gain": 27,
+      "loss": 18
+    },
+    "rest": {
+      "net": -18,
+      "rare": 19,
+      "gain": 31,
+      "loss": 49
+    },
+    "retrieval_gains_reversed": 42,
+    "rare_retrieval_losses_recovered": 30,
+    "question_loss_docs": 18
+  },
+  "dev_minus_train_ci": [
+    [
+      -1.1174,
+      -0.7693,
+      -0.6452,
+      -1.2141
+    ],
+    [
+      0.0204,
+      -0.0578,
+      0.332,
+      0.203
+    ]
+  ]
+}

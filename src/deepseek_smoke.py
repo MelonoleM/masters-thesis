@@ -11,7 +11,7 @@ import time
 from src.strategy_pilot import Examples, parse, price, prompt
 
 MODEL = "deepseek-flash"
-CAP = 50_000_000
+CAP = None  # No cumulative ceiling since 2026-12-24.
 RESERVE = price(MODEL, 2**20, 32)
 LEDGER = Path(__file__).resolve().parents[1]/"private"/"S007"/"charges.sqlite"
 RATE_DATE = date(2026, 12, 23)
@@ -31,7 +31,7 @@ def fixtures():
     return {name: prompt(query, examples) for name, examples in bank.groups(query).items()}
 
 
-def reserve(db, group, model=MODEL):
+def reserve(db, group, model=MODEL, *, limit=32):
     with db:
         db.execute("BEGIN IMMEDIATE")
         db.execute("""CREATE TABLE IF NOT EXISTS charges
@@ -41,20 +41,20 @@ def reserve(db, group, model=MODEL):
         spent, pending = db.execute(
             "SELECT coalesce(sum(micro),0), count(*) filter(where status='pending') FROM charges"
         ).fetchone()
-        if pending or spent + price(model, 2**20, 32) > CAP:
+        if pending or (CAP is not None and spent + price(model, 2**20, limit) > CAP):
             raise RuntimeError("unsettled request or budget risk: stop for review")
         if db.execute("SELECT 1 FROM charges WHERE job=?", (group,)).fetchone():
             return False
         db.execute("INSERT INTO charges(job,micro,status) VALUES(?,?,'pending')",
-                   (group, price(model, 2**20, 32)))
+                   (group, price(model, 2**20, limit)))
     return True
 
 
-def settle(db, group, reply, ms, model=MODEL):
+def settle(db, group, reply, ms, model=MODEL, *, limit=32):
     u = reply["usage"]
     x, y = u["prompt_tokens"], u["completion_tokens"]
     cost = price(model, x, y)
-    if x < 1 or x > 2**20 or y > 32 or u["total_tokens"] != x+y:
+    if x < 1 or x > 2**20 or y > limit or u["total_tokens"] != x+y:
         raise ValueError("unexpected token accounting")
     choice, = reply["choices"]
     pred = parse(choice["message"]["content"]) if choice["finish_reason"] == "stop" else None
